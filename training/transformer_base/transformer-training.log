@@ -1,0 +1,585 @@
+[{"stream_name":"stderr","time":6.888001804,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.888040714,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.888046748,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.888050843,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.448214532,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.448252454,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.448257279,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.44826254,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.777169683,"data":"On Kaggle:   True\n"}
+,{"stream_name":"stdout","time":15.777214214,"data":"Data:        /kaggle/input/datasets/highcodger10/training-corpus-ngec/splits\n"}
+,{"stream_name":"stdout","time":15.777220199,"data":"Small model: no test scores found\n"}
+,{"stream_name":"stdout","time":15.777223952,"data":"Copied from: nothing, no earlier run attached\n"}
+,{"stream_name":"stdout","time":16.09230215,"data":"PyTorch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":16.092343688,"data":"Device:  cuda\n"}
+,{"stream_name":"stdout","time":16.092351095,"data":"GPU 0:   Tesla T4 (16 GB)\n"}
+,{"stream_name":"stdout","time":16.092361805,"data":"GPU 1:   Tesla T4 (16 GB)\n"}
+,{"stream_name":"stdout","time":16.092365385,"data":"Training on 2 GPUs, 12,288 tokens per GPU per step\n"}
+,{"stream_name":"stdout","time":16.092368801,"data":"Direct GPU-to-GPU access: available\n"}
+,{"stream_name":"stdout","time":16.092372127,"data":"NCCL_P2P_DISABLE: 1\n"}
+,{"stream_name":"stdout","time":16.092375355,"data":"Data:    /kaggle/input/datasets/highcodger10/training-corpus-ngec/splits\n"}
+,{"stream_name":"stdout","time":56.391056559,"data":"Copy pairs added:        510,606\n"}
+,{"stream_name":"stdout","time":56.391100072,"data":"Training pairs in total: 7,818,674\n"}
+,{"stream_name":"stdout","time":56.391106716,"data":"Pairs needing no change: 10.0%\n"}
+,{"stream_name":"stdout","time":57.704383512,"data":"agreement_error\n"}
+,{"stream_name":"stdout","time":57.704434928,"data":"  input:  जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुँ ।\n"}
+,{"stream_name":"stdout","time":57.704443456,"data":"  target: जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुन् ।\n"}
+,{"stream_name":"stdout","time":57.704448841,"data":"\n"}
+,{"stream_name":"stdout","time":57.70445341,"data":"auxiliary_verb_missing\n"}
+,{"stream_name":"stdout","time":57.704457585,"data":"  input:  ब्युरोले उनलाई फैसला कार्यान्वयनको लागि काठमाडौं जिल्ला अदालतमा पेश गरेको।\n"}
+,{"stream_name":"stdout","time":57.704463597,"data":"  target: ब्युरोले उनलाई फैसला कार्यान्वयनको लागि काठमाडौं जिल्ला अदालतमा पेश गरेको थियो।\n"}
+,{"stream_name":"stdout","time":57.704468806,"data":"\n"}
+,{"stream_name":"stdout","time":57.704486101,"data":"case_marker_error\n"}
+,{"stream_name":"stdout","time":57.704491221,"data":"  input:  एग्रो फार्मले २० लाख रुपैयाँ बुझाएपछि नगरपालिका छुट्टै कारबाही प्रक्रिया अगाडि नबढाएको प्रमुख प्रशासकीय अधिकृत ईश्वरीप्रसाद पाण्डेले बताए ।\n"}
+,{"stream_name":"stdout","time":57.704496779,"data":"  target: एग्रो फार्मले २० लाख रुपैयाँ बुझाएपछि नगरपालिकाले छुट्टै कारबाही प्रक्रिया अगाडि नबढाएको प्रमुख प्रशासकीय अधिकृत ईश्वरीप्रसाद पाण्डेले बताए ।\n"}
+,{"stream_name":"stdout","time":57.704502771,"data":"\n"}
+,{"stream_name":"stdout","time":57.704506255,"data":"homophones_error\n"}
+,{"stream_name":"stdout","time":57.704509948,"data":"  input:  जिल्लाका राजनीतिक दलहरूले आचारसंहिता उल्लंघन नगर्ने प्रतिवद्धता जनाएको भय पनि उनीहरूले उल्लंघन गर्दै निर्वाचन प्रचारप्रसार गरिरहेका छन्।\n"}
+,{"stream_name":"stdout","time":57.704516848,"data":"  target: जिल्लाका राजनीतिक दलहरूले आचारसंहिता उल्लंघन नगर्ने प्रतिवद्धता जनाएको भए पनि उनीहरूले उल्लंघन गर्दै निर्वाचन प्रचारप्रसार गरिरहेका छन्।\n"}
+,{"stream_name":"stdout","time":57.70452128,"data":"\n"}
+,{"stream_name":"stdout","time":57.704524251,"data":"main_verb_missing\n"}
+,{"stream_name":"stdout","time":57.704527634,"data":"  input:  उनका पति काठमाडौंमा सुरक्षा गार्डको काम।\n"}
+,{"stream_name":"stdout","time":57.704531767,"data":"  target: उनका पति काठमाडौंमा सुरक्षा गार्डको काम गर्थे।\n"}
+,{"stream_name":"stdout","time":57.704535383,"data":"\n"}
+,{"stream_name":"stdout","time":57.704538257,"data":"multi_error\n"}
+,{"stream_name":"stdout","time":57.704541781,"data":"  input:  ८६.१ ओभरमा ५ ओभरको क्षतीमा ४२२ रन बनाएर गर्योय पारामाटाले डिक्लेयर?\n"}
+,{"stream_name":"stdout","time":57.704546181,"data":"  target: ८६.१ ओभरमा ५ ओभरको क्षतिमा ४२२ रन बनाएर पारामाटाले डिक्लेयर गर्योय।\n"}
+,{"stream_name":"stdout","time":57.704550648,"data":"\n"}
+,{"stream_name":"stdout","time":57.70455396,"data":"no_error\n"}
+,{"stream_name":"stdout","time":57.704557378,"data":"  input:  दुवै विधेयकलाई एक–दुई दिनमै मन्त्रिपरिषद् र प्रदेशसभामा पठाउने तयारीमा रहेको उनको भनाइ छ ।\n"}
+,{"stream_name":"stdout","time":57.704561926,"data":"  target: दुवै विधेयकलाई एक–दुई दिनमै मन्त्रिपरिषद् र प्रदेशसभामा पठाउने तयारीमा रहेको उनको भनाइ छ ।\n"}
+,{"stream_name":"stdout","time":57.704571267,"data":"\n"}
+,{"stream_name":"stdout","time":57.704575111,"data":"no_error_copy\n"}
+,{"stream_name":"stdout","time":57.704578392,"data":"  input:  स्थानीय, प्रदेश र प्रतिनिधिसभाको चुनाव सकिएसँगै नेपालको राजनीतिक गतिरोधको अन्त्य भएपछि देशले पनि समृद्धिको बाटो अँगाल्ने अनुमान गर्न थालिएको छ।\n"}
+,{"stream_name":"stdout","time":57.704583864,"data":"  target: स्थानीय, प्रदेश र प्रतिनिधिसभाको चुनाव सकिएसँगै नेपालको राजनीतिक गतिरोधको अन्त्य भएपछि देशले पनि समृद्धिको बाटो अँगाल्ने अनुमान गर्न थालिएको छ।\n"}
+,{"stream_name":"stdout","time":57.704589116,"data":"\n"}
+,{"stream_name":"stdout","time":57.704592336,"data":"punctuation_error\n"}
+,{"stream_name":"stdout","time":57.704595833,"data":"  input:  सुरुङभित्रको काम पनि लगभग सकिने क्रममा छ\n"}
+,{"stream_name":"stdout","time":57.704599711,"data":"  target: सुरुङभित्रको काम पनि लगभग सकिने क्रममा छ ।\n"}
+,{"stream_name":"stdout","time":57.704603686,"data":"\n"}
+,{"stream_name":"stdout","time":57.704606986,"data":"sentence_structure_error\n"}
+,{"stream_name":"stdout","time":57.704610331,"data":"  input:  हिएरोले पहिलो खेलमै पोर्चुगलको सामना गर्देछन्, यो हो अर्को रोचक कुरा ।\n"}
+,{"stream_name":"stdout","time":57.704614587,"data":"  target: हिएरोले पहिलो खेलमै पोर्चुगलको सामना गर्देछन्, यो अर्को रोचक कुरा हो ।\n"}
+,{"stream_name":"stdout","time":57.704618631,"data":"\n"}
+,{"stream_name":"stdout","time":57.704622172,"data":"spelling_error\n"}
+,{"stream_name":"stdout","time":57.704625517,"data":"  input:  प्रधानमन्त्री केपी षर्मा ओलीको सरकार बन्ने बेलामा यस्तै भरोसाका अनेकन् पुरियाहरू बाँडिएको थियो।\n"}
+,{"stream_name":"stdout","time":57.704630403,"data":"  target: प्रधानमन्त्री केपी शर्मा ओलीको सरकार बन्ने बेलामा यस्तै भरोसाका अनेकन् पुरियाहरू बाँडिएको थियो।\n"}
+,{"stream_name":"stdout","time":57.704635012,"data":"\n"}
+,{"stream_name":"stdout","time":57.704638246,"data":"verb_inflections\n"}
+,{"stream_name":"stdout","time":57.704641577,"data":"  input:  उनले सर्तअनुसार काम नगर्नेको अनुमतिपत्र खोस्ने र निश्चित प्रतिशतभन्दा बढी सेयर बिक्री गर्न नपाइनेछ व्यवस्था गर्न माग गरे ।\n"}
+,{"stream_name":"stdout","time":57.704646762,"data":"  target: उनले सर्तअनुसार काम नगर्नेको अनुमतिपत्र खोस्ने र निश्चित प्रतिशतभन्दा बढी सेयर बिक्री गर्न नपाइने व्यवस्था गर्न माग गरे ।\n"}
+,{"stream_name":"stdout","time":57.70465478,"data":"\n"}
+,{"stream_name":"stdout","time":61.681094172,"data":"Different correct sentences: 2,593,741\n"}
+,{"stream_name":"stdout","time":219.055893497,"data":"Vocabulary size:       16000\n"}
+,{"stream_name":"stdout","time":219.055943141,"data":"Tokenizer fingerprint: 5865050d3ecc10c5\n"}
+,{"stream_name":"stdout","time":219.251215653,"data":"Sentence: जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुन् ।\n"}
+,{"stream_name":"stdout","time":219.251249063,"data":"Pieces:   ['▁जबकी', '▁उनी', '▁टाइगर', '▁श्र', 'ा', 'फ', 'सँगको', '▁सम्वन्ध', 'कै', '▁बलमा', '▁यहाँसम्म', '▁आएकी', '▁हुन्', '▁।']\n"}
+,{"stream_name":"stdout","time":219.251261065,"data":"IDs:      [10391, 331, 11702, 7681, 352, 941, 1457, 9089, 337, 1534, 9209, 3192, 312, 260]\n"}
+,{"stream_name":"stdout","time":219.287418364,"data":"\n"}
+,{"stream_name":"stdout","time":219.287438171,"data":"Round-trip exact on validation sentences: 100.00%\n"}
+,{"stream_name":"stdout","time":331.760653796,"data":"Training pairs:   7,818,645 (29 longer than 96 tokens left out)\n"}
+,{"stream_name":"stdout","time":331.760695278,"data":"Validation pairs: 11,000 (0 left out)\n"}
+,{"stream_name":"stdout","time":356.557511903,"data":"Batches per epoch:      7,038\n"}
+,{"stream_name":"stdout","time":356.557565282,"data":"Sentences per batch:    1111 on average, from 1 to 2805\n"}
+,{"stream_name":"stdout","time":356.557586369,"data":"Different batch shapes: 525\n"}
+,{"stream_name":"stdout","time":356.557591539,"data":"\n"}
+,{"stream_name":"stdout","time":356.557596216,"data":"Source batch:         (4, 32)\n"}
+,{"stream_name":"stdout","time":356.557601303,"data":"Decoder input batch:  (4, 32)\n"}
+,{"stream_name":"stdout","time":356.557605939,"data":"Decoder output batch: (4, 32)\n"}
+,{"stream_name":"stdout","time":357.272702039,"data":"Parameters: 52.3M\n"}
+,{"stream_name":"stdout","time":357.272744017,"data":"  of which the shared embedding table: 8.2M\n"}
+,{"stream_name":"stdout","time":362.459834469,"data":"First batch: 512 sentences\n"}
+,{"stream_name":"stdout","time":362.459880647,"data":"Logits shape: (512, 48, 16000) = (batch, target length, vocabulary)\n"}
+,{"stream_name":"stdout","time":362.459887695,"data":"Loss of the untrained model: 10.33\n"}
+,{"stream_name":"stdout","time":362.459892361,"data":"ln(vocabulary size):         9.68\n"}
+,{"stream_name":"stdout","time":363.45104739,"data":"input:  फलस्वरुप म नमरीकन पालुङ पुगी।\n"}
+,{"stream_name":"stdout","time":363.451109924,"data":"output: ७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४७४\n"}
+,{"stream_name":"stdout","time":363.451119608,"data":"\n"}
+,{"stream_name":"stdout","time":363.451123914,"data":"input:  तर उनी सलमानभन्दा २० वर्ष कान्छा हुनुहुन्छ।\n"}
+,{"stream_name":"stdout","time":363.451128447,"data":"output: शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा \n"}
+,{"stream_name":"stdout","time":363.451146677,"data":"\n"}
+,{"stream_name":"stdout","time":363.451150574,"data":"input:  राष्ट्र बैंकमार्फत यातायात व्यवसायी समितिहरूको बैंक खाता रोक्का गरिएपछि उनले ती खातामा भएको रकमबारे पनि प्रश्न उठाएका छे ।\n"}
+,{"stream_name":"stdout","time":363.451155391,"data":"output: शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा \n"}
+,{"stream_name":"stdout","time":363.451159337,"data":"\n"}
+,{"stream_name":"stdout","time":363.45116235,"data":"input:  धनुषा क्षेत्र नं.३ मा यसपटक तपाई पराजित भयो ।\n"}
+,{"stream_name":"stdout","time":363.45116571,"data":"output: शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा शर्मा \n"}
+,{"stream_name":"stdout","time":363.451170198,"data":"\n"}
+,{"stream_name":"stdout","time":363.451174747,"data":"input:  नेपालमा भ्रष्टाचारको जालो मौलाउँदै गएको छ र यसको पोषणमा अहिलेका प्रमुख दलहरूले कुनै कसर बाँकी राखेका छैनस् ।\n"}
+,{"stream_name":"stdout","time":363.451179118,"data":"output: अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता अनिता \n"}
+,{"stream_name":"stdout","time":363.451183141,"data":"\n"}
+,{"stream_name":"stdout","time":365.80554807,"data":"7,038 steps per epoch, 35,190 steps in total\n"}
+,{"stream_name":"stdout","time":365.805578393,"data":"Mixed precision: on (torch.float16)\n"}
+,{"stream_name":"stdout","time":376.976498474,"data":"Epoch 1/5: 7,038 steps to go\n"}
+,{"stream_name":"stdout","time":378.986267758,"data":"First step done in 2.0 s\n"}
+,{"stream_name":"stdout","time":437.511285663,"data":"Epoch 1/5 | step 127/7,038 | 2.10 steps/s | loss 9.406 | lr 1.6e-05 | memory 8.2+7.4GB | 55 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":497.867996277,"data":"Epoch 1/5 | step 241/7,038 | 1.99 steps/s | loss 8.725 | lr 3.0e-05 | memory 8.2+7.4GB | 57 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":558.141475474,"data":"Epoch 1/5 | step 356/7,038 | 1.97 steps/s | loss 8.186 | lr 4.5e-05 | memory 8.2+7.4GB | 57 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":618.457811609,"data":"Epoch 1/5 | step 472/7,038 | 1.95 steps/s | loss 7.596 | lr 5.9e-05 | memory 8.2+7.4GB | 56 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":678.551551327,"data":"Epoch 1/5 | step 586/7,038 | 1.94 steps/s | loss 6.961 | lr 7.3e-05 | memory 8.2+7.4GB | 55 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":739.040145945,"data":"Epoch 1/5 | step 701/7,038 | 1.94 steps/s | loss 6.361 | lr 8.8e-05 | memory 8.2+7.4GB | 55 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":799.159726219,"data":"Epoch 1/5 | step 816/7,038 | 1.93 steps/s | loss 5.879 | lr 1.0e-04 | memory 8.2+7.4GB | 54 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":859.357604233,"data":"Epoch 1/5 | step 931/7,038 | 1.93 steps/s | loss 5.461 | lr 1.2e-04 | memory 8.2+7.4GB | 53 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":919.49650726,"data":"Epoch 1/5 | step 1,043/7,038 | 1.92 steps/s | loss 5.128 | lr 1.3e-04 | memory 8.2+7.4GB | 52 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":979.999347733,"data":"Epoch 1/5 | step 1,158/7,038 | 1.92 steps/s | loss 4.830 | lr 1.4e-04 | memory 8.2+7.4GB | 51 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1040.283943186,"data":"Epoch 1/5 | step 1,271/7,038 | 1.92 steps/s | loss 4.570 | lr 1.6e-04 | memory 8.2+7.4GB | 50 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1100.577850252,"data":"Epoch 1/5 | step 1,385/7,038 | 1.91 steps/s | loss 4.341 | lr 1.7e-04 | memory 8.2+7.4GB | 49 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1160.801575521,"data":"Epoch 1/5 | step 1,499/7,038 | 1.91 steps/s | loss 4.144 | lr 1.9e-04 | memory 8.2+7.4GB | 48 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1221.126189705,"data":"Epoch 1/5 | step 1,614/7,038 | 1.91 steps/s | loss 3.971 | lr 2.0e-04 | memory 8.2+7.4GB | 47 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1281.449229203,"data":"Epoch 1/5 | step 1,728/7,038 | 1.91 steps/s | loss 3.819 | lr 2.2e-04 | memory 8.2+7.4GB | 46 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1341.605580061,"data":"Epoch 1/5 | step 1,840/7,038 | 1.91 steps/s | loss 3.684 | lr 2.3e-04 | memory 8.2+7.4GB | 45 min left in this epoch, 4.9 h in all\n"}
+,{"stream_name":"stdout","time":1401.686449912,"data":"Epoch 1/5 | step 1,953/7,038 | 1.91 steps/s | loss 3.561 | lr 2.4e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1462.010299101,"data":"Epoch 1/5 | step 2,066/7,038 | 1.90 steps/s | loss 3.452 | lr 2.6e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1522.341459902,"data":"Epoch 1/5 | step 2,180/7,038 | 1.90 steps/s | loss 3.354 | lr 2.7e-04 | memory 8.2+7.4GB | 43 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1582.484625692,"data":"Epoch 1/5 | step 2,297/7,038 | 1.91 steps/s | loss 3.264 | lr 2.9e-04 | memory 8.2+7.4GB | 41 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1642.632809496,"data":"Epoch 1/5 | step 2,412/7,038 | 1.91 steps/s | loss 3.182 | lr 3.0e-04 | memory 8.2+7.4GB | 40 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1702.708022985,"data":"Epoch 1/5 | step 2,527/7,038 | 1.91 steps/s | loss 3.109 | lr 3.2e-04 | memory 8.2+7.4GB | 39 min left in this epoch, 4.8 h in all\n"}
+,{"stream_name":"stdout","time":1763.079959311,"data":"Epoch 1/5 | step 2,643/7,038 | 1.91 steps/s | loss 3.040 | lr 3.3e-04 | memory 8.2+7.4GB | 38 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":1823.453679996,"data":"Epoch 1/5 | step 2,756/7,038 | 1.91 steps/s | loss 2.977 | lr 3.4e-04 | memory 8.2+7.4GB | 37 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":1883.88641266,"data":"Epoch 1/5 | step 2,870/7,038 | 1.90 steps/s | loss 2.918 | lr 3.6e-04 | memory 8.2+7.4GB | 36 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":1943.999427084,"data":"Epoch 1/5 | step 2,984/7,038 | 1.90 steps/s | loss 2.863 | lr 3.7e-04 | memory 8.2+7.4GB | 35 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":2004.025139103,"data":"Epoch 1/5 | step 3,098/7,038 | 1.90 steps/s | loss 2.814 | lr 3.9e-04 | memory 8.2+7.4GB | 34 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":2064.180934076,"data":"Epoch 1/5 | step 3,213/7,038 | 1.90 steps/s | loss 2.767 | lr 4.0e-04 | memory 8.2+7.4GB | 33 min left in this epoch, 4.7 h in all\n"}
+,{"stream_name":"stdout","time":2124.187399424,"data":"Epoch 1/5 | step 3,328/7,038 | 1.90 steps/s | loss 2.723 | lr 4.2e-04 | memory 8.2+7.4GB | 32 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2184.232843422,"data":"Epoch 1/5 | step 3,443/7,038 | 1.91 steps/s | loss 2.682 | lr 4.3e-04 | memory 8.2+7.4GB | 31 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2244.696129941,"data":"Epoch 1/5 | step 3,558/7,038 | 1.91 steps/s | loss 2.643 | lr 4.4e-04 | memory 8.2+7.4GB | 30 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2305.068125251,"data":"Epoch 1/5 | step 3,672/7,038 | 1.90 steps/s | loss 2.606 | lr 4.6e-04 | memory 8.2+7.4GB | 29 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2365.208473661,"data":"Epoch 1/5 | step 3,789/7,038 | 1.91 steps/s | loss 2.572 | lr 4.7e-04 | memory 8.2+7.4GB | 28 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2425.498599807,"data":"Epoch 1/5 | step 3,907/7,038 | 1.91 steps/s | loss 2.541 | lr 4.9e-04 | memory 8.2+7.4GB | 27 min left in this epoch, 4.6 h in all\n"}
+,{"stream_name":"stdout","time":2485.524476456,"data":"Epoch 1/5 | step 4,020/7,038 | 1.91 steps/s | loss 2.510 | lr 5.0e-04 | memory 8.2+7.4GB | 26 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2545.873751805,"data":"Epoch 1/5 | step 4,136/7,038 | 1.91 steps/s | loss 2.481 | lr 5.0e-04 | memory 8.2+7.4GB | 25 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2605.898783768,"data":"Epoch 1/5 | step 4,249/7,038 | 1.91 steps/s | loss 2.454 | lr 5.0e-04 | memory 8.2+7.4GB | 24 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2666.33228492,"data":"Epoch 1/5 | step 4,365/7,038 | 1.91 steps/s | loss 2.427 | lr 5.0e-04 | memory 8.2+7.4GB | 23 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2726.834598998,"data":"Epoch 1/5 | step 4,481/7,038 | 1.91 steps/s | loss 2.403 | lr 5.0e-04 | memory 8.2+7.4GB | 22 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2786.876199418,"data":"Epoch 1/5 | step 4,596/7,038 | 1.91 steps/s | loss 2.379 | lr 5.0e-04 | memory 8.2+7.4GB | 21 min left in this epoch, 4.5 h in all\n"}
+,{"stream_name":"stdout","time":2847.273311818,"data":"Epoch 1/5 | step 4,710/7,038 | 1.91 steps/s | loss 2.356 | lr 5.0e-04 | memory 8.2+7.4GB | 20 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":2907.700522304,"data":"Epoch 1/5 | step 4,828/7,038 | 1.91 steps/s | loss 2.335 | lr 5.0e-04 | memory 8.2+7.4GB | 19 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":2968.109842701,"data":"Epoch 1/5 | step 4,945/7,038 | 1.91 steps/s | loss 2.314 | lr 5.0e-04 | memory 8.2+7.4GB | 18 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":3028.38136496,"data":"Epoch 1/5 | step 5,058/7,038 | 1.91 steps/s | loss 2.294 | lr 5.0e-04 | memory 8.2+7.4GB | 17 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":3088.4149132,"data":"Epoch 1/5 | step 5,174/7,038 | 1.91 steps/s | loss 2.275 | lr 5.0e-04 | memory 8.2+7.4GB | 16 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":3148.513646662,"data":"Epoch 1/5 | step 5,290/7,038 | 1.91 steps/s | loss 2.257 | lr 5.0e-04 | memory 8.2+7.4GB | 15 min left in this epoch, 4.4 h in all\n"}
+,{"stream_name":"stdout","time":3208.882770342,"data":"Epoch 1/5 | step 5,406/7,038 | 1.91 steps/s | loss 2.239 | lr 5.0e-04 | memory 8.2+7.4GB | 14 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3269.067620615,"data":"Epoch 1/5 | step 5,518/7,038 | 1.91 steps/s | loss 2.222 | lr 5.0e-04 | memory 8.2+7.4GB | 13 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3329.143482535,"data":"Epoch 1/5 | step 5,633/7,038 | 1.91 steps/s | loss 2.206 | lr 5.0e-04 | memory 8.2+7.4GB | 12 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3389.385424651,"data":"Epoch 1/5 | step 5,748/7,038 | 1.91 steps/s | loss 2.191 | lr 5.0e-04 | memory 8.2+7.4GB | 11 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3449.44154218,"data":"Epoch 1/5 | step 5,862/7,038 | 1.91 steps/s | loss 2.176 | lr 5.0e-04 | memory 8.2+7.4GB | 10 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3509.657969144,"data":"Epoch 1/5 | step 5,976/7,038 | 1.91 steps/s | loss 2.161 | lr 5.0e-04 | memory 8.2+7.4GB | 9 min left in this epoch, 4.3 h in all\n"}
+,{"stream_name":"stdout","time":3569.990536375,"data":"Epoch 1/5 | step 6,089/7,038 | 1.91 steps/s | loss 2.147 | lr 4.9e-04 | memory 8.2+7.4GB | 8 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3630.286217036,"data":"Epoch 1/5 | step 6,203/7,038 | 1.91 steps/s | loss 2.134 | lr 4.9e-04 | memory 8.2+7.4GB | 7 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3690.590699914,"data":"Epoch 1/5 | step 6,318/7,038 | 1.91 steps/s | loss 2.121 | lr 4.9e-04 | memory 8.2+7.4GB | 6 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3750.64045166,"data":"Epoch 1/5 | step 6,430/7,038 | 1.91 steps/s | loss 2.108 | lr 4.9e-04 | memory 8.2+7.4GB | 5 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3810.860787649,"data":"Epoch 1/5 | step 6,545/7,038 | 1.91 steps/s | loss 2.096 | lr 4.9e-04 | memory 8.2+7.4GB | 4 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3871.053115065,"data":"Epoch 1/5 | step 6,659/7,038 | 1.91 steps/s | loss 2.084 | lr 4.9e-04 | memory 8.2+7.4GB | 3 min left in this epoch, 4.2 h in all\n"}
+,{"stream_name":"stdout","time":3931.346983907,"data":"Epoch 1/5 | step 6,775/7,038 | 1.91 steps/s | loss 2.073 | lr 4.9e-04 | memory 8.2+7.4GB | 2 min left in this epoch, 4.1 h in all\n"}
+,{"stream_name":"stdout","time":3991.396273693,"data":"Epoch 1/5 | step 6,889/7,038 | 1.91 steps/s | loss 2.062 | lr 4.9e-04 | memory 8.2+7.4GB | 1 min left in this epoch, 4.1 h in all\n"}
+,{"stream_name":"stdout","time":4051.882247758,"data":"Epoch 1/5 | step 7,003/7,038 | 1.91 steps/s | loss 2.052 | lr 4.9e-04 | memory 8.2+7.4GB | 0 min left in this epoch, 4.1 h in all\n"}
+,{"stream_name":"stdout","time":4081.774959191,"data":"Epoch 1: train loss 2.049 | valid loss 0.147 | 61.9 min\n"}
+,{"stream_name":"stdout","time":4081.775000616,"data":"  [agreement_error] ✓\n"}
+,{"stream_name":"stdout","time":4081.7750062,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":4081.775010963,"data":"    output: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":4081.775015685,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":4081.775019954,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":4081.775024049,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":4081.77502921,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":4081.775045105,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":4081.775050312,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":4081.775053775,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":4081.775057785,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":4081.775061639,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":4093.90216086,"data":"Epoch 2/5: 7,038 steps to go\n"}
+,{"stream_name":"stdout","time":4094.473147211,"data":"First step done in 0.6 s\n"}
+,{"stream_name":"stdout","time":4154.105483613,"data":"Epoch 2/5 | step 114/7,038 | 1.89 steps/s | loss 1.409 | lr 4.9e-04 | memory 8.2+7.4GB | 61 min left in this epoch, 4.1 h in all\n"}
+,{"stream_name":"stdout","time":4214.258679774,"data":"Epoch 2/5 | step 228/7,038 | 1.89 steps/s | loss 1.409 | lr 4.9e-04 | memory 8.2+7.4GB | 60 min left in this epoch, 4.1 h in all\n"}
+,{"stream_name":"stdout","time":4274.700087844,"data":"Epoch 2/5 | step 345/7,038 | 1.91 steps/s | loss 1.408 | lr 4.9e-04 | memory 8.2+7.4GB | 58 min left in this epoch, 4.0 h in all\n"}
+,{"stream_name":"stdout","time":4335.100027679,"data":"Epoch 2/5 | step 460/7,038 | 1.91 steps/s | loss 1.407 | lr 4.9e-04 | memory 8.2+7.4GB | 57 min left in this epoch, 4.0 h in all\n"}
+,{"stream_name":"stdout","time":4395.475512675,"data":"Epoch 2/5 | step 577/7,038 | 1.91 steps/s | loss 1.407 | lr 4.8e-04 | memory 8.2+7.4GB | 56 min left in this epoch, 4.0 h in all\n"}
+,{"stream_name":"stdout","time":4455.952082955,"data":"Epoch 2/5 | step 693/7,038 | 1.91 steps/s | loss 1.407 | lr 4.8e-04 | memory 8.2+7.4GB | 55 min left in this epoch, 4.0 h in all\n"}
+,{"stream_name":"stdout","time":4516.137732024,"data":"Epoch 2/5 | step 810/7,038 | 1.92 steps/s | loss 1.407 | lr 4.8e-04 | memory 8.2+7.4GB | 54 min left in this epoch, 4.0 h in all\n"}
+,{"stream_name":"stdout","time":4576.224895934,"data":"Epoch 2/5 | step 925/7,038 | 1.92 steps/s | loss 1.407 | lr 4.8e-04 | memory 8.2+7.4GB | 53 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4636.35882093,"data":"Epoch 2/5 | step 1,040/7,038 | 1.92 steps/s | loss 1.407 | lr 4.8e-04 | memory 8.2+7.4GB | 52 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4696.406767755,"data":"Epoch 2/5 | step 1,153/7,038 | 1.91 steps/s | loss 1.406 | lr 4.8e-04 | memory 8.2+7.4GB | 51 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4756.808307048,"data":"Epoch 2/5 | step 1,269/7,038 | 1.91 steps/s | loss 1.406 | lr 4.8e-04 | memory 8.2+7.4GB | 50 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4817.29807184,"data":"Epoch 2/5 | step 1,384/7,038 | 1.91 steps/s | loss 1.406 | lr 4.8e-04 | memory 8.2+7.4GB | 49 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4877.608132725,"data":"Epoch 2/5 | step 1,498/7,038 | 1.91 steps/s | loss 1.405 | lr 4.8e-04 | memory 8.2+7.4GB | 48 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4937.942542971,"data":"Epoch 2/5 | step 1,615/7,038 | 1.91 steps/s | loss 1.405 | lr 4.7e-04 | memory 8.2+7.4GB | 47 min left in this epoch, 3.9 h in all\n"}
+,{"stream_name":"stdout","time":4998.446906618,"data":"Epoch 2/5 | step 1,732/7,038 | 1.91 steps/s | loss 1.404 | lr 4.7e-04 | memory 8.2+7.4GB | 46 min left in this epoch, 3.8 h in all\n"}
+,{"stream_name":"stdout","time":5058.47261007,"data":"Epoch 2/5 | step 1,848/7,038 | 1.92 steps/s | loss 1.404 | lr 4.7e-04 | memory 8.2+7.4GB | 45 min left in this epoch, 3.8 h in all\n"}
+,{"stream_name":"stdout","time":5118.493255551,"data":"Epoch 2/5 | step 1,964/7,038 | 1.92 steps/s | loss 1.404 | lr 4.7e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 3.8 h in all\n"}
+,{"stream_name":"stdout","time":5178.821132193,"data":"Epoch 2/5 | step 2,080/7,038 | 1.92 steps/s | loss 1.403 | lr 4.7e-04 | memory 8.2+7.4GB | 43 min left in this epoch, 3.8 h in all\n"}
+,{"stream_name":"stdout","time":5238.879892099,"data":"Epoch 2/5 | step 2,197/7,038 | 1.92 steps/s | loss 1.403 | lr 4.7e-04 | memory 8.2+7.4GB | 42 min left in this epoch, 3.8 h in all\n"}
+,{"stream_name":"stdout","time":5299.046335356,"data":"Epoch 2/5 | step 2,312/7,038 | 1.92 steps/s | loss 1.403 | lr 4.7e-04 | memory 8.2+7.4GB | 41 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5359.079463231,"data":"Epoch 2/5 | step 2,425/7,038 | 1.92 steps/s | loss 1.402 | lr 4.6e-04 | memory 8.2+7.4GB | 40 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5419.439249286,"data":"Epoch 2/5 | step 2,541/7,038 | 1.92 steps/s | loss 1.402 | lr 4.6e-04 | memory 8.2+7.4GB | 39 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5479.702232512,"data":"Epoch 2/5 | step 2,656/7,038 | 1.92 steps/s | loss 1.402 | lr 4.6e-04 | memory 8.2+7.4GB | 38 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5540.009211157,"data":"Epoch 2/5 | step 2,772/7,038 | 1.92 steps/s | loss 1.401 | lr 4.6e-04 | memory 8.2+7.4GB | 37 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5600.354284544,"data":"Epoch 2/5 | step 2,885/7,038 | 1.92 steps/s | loss 1.401 | lr 4.6e-04 | memory 8.2+7.4GB | 36 min left in this epoch, 3.7 h in all\n"}
+,{"stream_name":"stdout","time":5660.866598943,"data":"Epoch 2/5 | step 3,001/7,038 | 1.92 steps/s | loss 1.401 | lr 4.6e-04 | memory 8.2+7.4GB | 35 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":5721.388407676,"data":"Epoch 2/5 | step 3,118/7,038 | 1.92 steps/s | loss 1.401 | lr 4.6e-04 | memory 8.2+7.4GB | 34 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":5781.496501422,"data":"Epoch 2/5 | step 3,233/7,038 | 1.92 steps/s | loss 1.400 | lr 4.5e-04 | memory 8.2+7.4GB | 33 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":5841.822579199,"data":"Epoch 2/5 | step 3,347/7,038 | 1.91 steps/s | loss 1.400 | lr 4.5e-04 | memory 8.2+7.4GB | 32 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":5901.963523906,"data":"Epoch 2/5 | step 3,464/7,038 | 1.92 steps/s | loss 1.400 | lr 4.5e-04 | memory 8.2+7.4GB | 31 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":5962.29984784,"data":"Epoch 2/5 | step 3,578/7,038 | 1.92 steps/s | loss 1.399 | lr 4.5e-04 | memory 8.2+7.4GB | 30 min left in this epoch, 3.6 h in all\n"}
+,{"stream_name":"stdout","time":6022.436651609,"data":"Epoch 2/5 | step 3,693/7,038 | 1.91 steps/s | loss 1.399 | lr 4.5e-04 | memory 8.2+7.4GB | 29 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6082.478757238,"data":"Epoch 2/5 | step 3,805/7,038 | 1.91 steps/s | loss 1.399 | lr 4.5e-04 | memory 8.2+7.4GB | 28 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6142.658981034,"data":"Epoch 2/5 | step 3,920/7,038 | 1.91 steps/s | loss 1.399 | lr 4.4e-04 | memory 8.2+7.4GB | 27 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6202.916377506,"data":"Epoch 2/5 | step 4,034/7,038 | 1.91 steps/s | loss 1.398 | lr 4.4e-04 | memory 8.2+7.4GB | 26 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6263.17838682,"data":"Epoch 2/5 | step 4,149/7,038 | 1.91 steps/s | loss 1.398 | lr 4.4e-04 | memory 8.2+7.4GB | 25 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6323.334734253,"data":"Epoch 2/5 | step 4,263/7,038 | 1.91 steps/s | loss 1.398 | lr 4.4e-04 | memory 8.2+7.4GB | 24 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6383.78855919,"data":"Epoch 2/5 | step 4,378/7,038 | 1.91 steps/s | loss 1.398 | lr 4.4e-04 | memory 8.2+7.4GB | 23 min left in this epoch, 3.5 h in all\n"}
+,{"stream_name":"stdout","time":6443.967368364,"data":"Epoch 2/5 | step 4,492/7,038 | 1.91 steps/s | loss 1.397 | lr 4.3e-04 | memory 8.2+7.4GB | 22 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6504.489897644,"data":"Epoch 2/5 | step 4,608/7,038 | 1.91 steps/s | loss 1.397 | lr 4.3e-04 | memory 8.2+7.4GB | 21 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6564.576577857,"data":"Epoch 2/5 | step 4,720/7,038 | 1.91 steps/s | loss 1.397 | lr 4.3e-04 | memory 8.2+7.4GB | 20 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6624.943713048,"data":"Epoch 2/5 | step 4,835/7,038 | 1.91 steps/s | loss 1.396 | lr 4.3e-04 | memory 8.2+7.4GB | 19 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6685.250361069,"data":"Epoch 2/5 | step 4,949/7,038 | 1.91 steps/s | loss 1.396 | lr 4.3e-04 | memory 8.2+7.4GB | 18 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6745.725854041,"data":"Epoch 2/5 | step 5,062/7,038 | 1.91 steps/s | loss 1.396 | lr 4.3e-04 | memory 8.2+7.4GB | 17 min left in this epoch, 3.4 h in all\n"}
+,{"stream_name":"stdout","time":6805.829820714,"data":"Epoch 2/5 | step 5,176/7,038 | 1.91 steps/s | loss 1.396 | lr 4.2e-04 | memory 8.2+7.4GB | 16 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":6866.02957226,"data":"Epoch 2/5 | step 5,291/7,038 | 1.91 steps/s | loss 1.395 | lr 4.2e-04 | memory 8.2+7.4GB | 15 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":6926.467720244,"data":"Epoch 2/5 | step 5,407/7,038 | 1.91 steps/s | loss 1.395 | lr 4.2e-04 | memory 8.2+7.4GB | 14 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":6986.880723745,"data":"Epoch 2/5 | step 5,522/7,038 | 1.91 steps/s | loss 1.395 | lr 4.2e-04 | memory 8.2+7.4GB | 13 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":7046.952142549,"data":"Epoch 2/5 | step 5,635/7,038 | 1.91 steps/s | loss 1.394 | lr 4.1e-04 | memory 8.2+7.4GB | 12 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":7107.253307142,"data":"Epoch 2/5 | step 5,749/7,038 | 1.91 steps/s | loss 1.394 | lr 4.1e-04 | memory 8.2+7.4GB | 11 min left in this epoch, 3.3 h in all\n"}
+,{"stream_name":"stdout","time":7167.44043456,"data":"Epoch 2/5 | step 5,864/7,038 | 1.91 steps/s | loss 1.394 | lr 4.1e-04 | memory 8.2+7.4GB | 10 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7227.559260122,"data":"Epoch 2/5 | step 5,979/7,038 | 1.91 steps/s | loss 1.394 | lr 4.1e-04 | memory 8.2+7.4GB | 9 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7287.791893765,"data":"Epoch 2/5 | step 6,093/7,038 | 1.91 steps/s | loss 1.393 | lr 4.1e-04 | memory 8.2+7.4GB | 8 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7348.29766302,"data":"Epoch 2/5 | step 6,209/7,038 | 1.91 steps/s | loss 1.393 | lr 4.0e-04 | memory 8.2+7.4GB | 7 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7408.546531813,"data":"Epoch 2/5 | step 6,324/7,038 | 1.91 steps/s | loss 1.393 | lr 4.0e-04 | memory 8.2+7.4GB | 6 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7468.826772463,"data":"Epoch 2/5 | step 6,439/7,038 | 1.91 steps/s | loss 1.393 | lr 4.0e-04 | memory 8.2+7.4GB | 5 min left in this epoch, 3.2 h in all\n"}
+,{"stream_name":"stdout","time":7528.917729667,"data":"Epoch 2/5 | step 6,553/7,038 | 1.91 steps/s | loss 1.392 | lr 4.0e-04 | memory 8.2+7.4GB | 4 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7589.001313661,"data":"Epoch 2/5 | step 6,668/7,038 | 1.91 steps/s | loss 1.392 | lr 4.0e-04 | memory 8.2+7.4GB | 3 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7649.387393993,"data":"Epoch 2/5 | step 6,783/7,038 | 1.91 steps/s | loss 1.392 | lr 3.9e-04 | memory 8.2+7.4GB | 2 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7709.828410883,"data":"Epoch 2/5 | step 6,898/7,038 | 1.91 steps/s | loss 1.392 | lr 3.9e-04 | memory 8.2+7.4GB | 1 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7770.197621014,"data":"Epoch 2/5 | step 7,013/7,038 | 1.91 steps/s | loss 1.392 | lr 3.9e-04 | memory 8.2+7.4GB | 0 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7795.538445565,"data":"Epoch 2: train loss 1.392 | valid loss 0.128 | 61.9 min\n"}
+,{"stream_name":"stdout","time":7795.538513048,"data":"  [agreement_error] ✓\n"}
+,{"stream_name":"stdout","time":7795.538520781,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":7795.538525646,"data":"    output: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":7795.53853012,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":7795.538534459,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":7795.538538703,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":7795.5385494,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":7795.538566667,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":7795.53857389,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":7795.538578745,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":7795.538584834,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":7795.538590579,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":7807.488766667,"data":"Epoch 3/5: 7,038 steps to go\n"}
+,{"stream_name":"stdout","time":7808.283672796,"data":"First step done in 0.8 s\n"}
+,{"stream_name":"stdout","time":7867.497065,"data":"Epoch 3/5 | step 112/7,038 | 1.87 steps/s | loss 1.376 | lr 3.9e-04 | memory 8.2+7.4GB | 62 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7927.519707455,"data":"Epoch 3/5 | step 228/7,038 | 1.90 steps/s | loss 1.375 | lr 3.8e-04 | memory 8.2+7.4GB | 60 min left in this epoch, 3.1 h in all\n"}
+,{"stream_name":"stdout","time":7987.671988179,"data":"Epoch 3/5 | step 341/7,038 | 1.89 steps/s | loss 1.375 | lr 3.8e-04 | memory 8.2+7.4GB | 59 min left in this epoch, 3.0 h in all\n"}
+,{"stream_name":"stdout","time":8047.662003735,"data":"Epoch 3/5 | step 458/7,038 | 1.91 steps/s | loss 1.376 | lr 3.8e-04 | memory 8.2+7.4GB | 58 min left in this epoch, 3.0 h in all\n"}
+,{"stream_name":"stdout","time":8107.792286005,"data":"Epoch 3/5 | step 575/7,038 | 1.91 steps/s | loss 1.375 | lr 3.8e-04 | memory 8.2+7.4GB | 56 min left in this epoch, 3.0 h in all\n"}
+,{"stream_name":"stdout","time":8167.860446906,"data":"Epoch 3/5 | step 690/7,038 | 1.91 steps/s | loss 1.375 | lr 3.7e-04 | memory 8.2+7.4GB | 55 min left in this epoch, 3.0 h in all\n"}
+,{"stream_name":"stdout","time":8228.217433933,"data":"Epoch 3/5 | step 804/7,038 | 1.91 steps/s | loss 1.374 | lr 3.7e-04 | memory 8.2+7.4GB | 54 min left in this epoch, 3.0 h in all\n"}
+,{"stream_name":"stdout","time":8288.506157449,"data":"Epoch 3/5 | step 919/7,038 | 1.91 steps/s | loss 1.374 | lr 3.7e-04 | memory 8.2+7.4GB | 53 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8348.710361015,"data":"Epoch 3/5 | step 1,032/7,038 | 1.91 steps/s | loss 1.374 | lr 3.7e-04 | memory 8.2+7.4GB | 52 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8409.255963408,"data":"Epoch 3/5 | step 1,148/7,038 | 1.91 steps/s | loss 1.374 | lr 3.6e-04 | memory 8.2+7.4GB | 51 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8469.417801983,"data":"Epoch 3/5 | step 1,262/7,038 | 1.91 steps/s | loss 1.374 | lr 3.6e-04 | memory 8.2+7.4GB | 50 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8529.916780188,"data":"Epoch 3/5 | step 1,378/7,038 | 1.91 steps/s | loss 1.374 | lr 3.6e-04 | memory 8.2+7.4GB | 49 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8590.231007651,"data":"Epoch 3/5 | step 1,493/7,038 | 1.91 steps/s | loss 1.374 | lr 3.6e-04 | memory 8.2+7.4GB | 48 min left in this epoch, 2.9 h in all\n"}
+,{"stream_name":"stdout","time":8650.358822941,"data":"Epoch 3/5 | step 1,607/7,038 | 1.91 steps/s | loss 1.374 | lr 3.5e-04 | memory 8.2+7.4GB | 47 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":8710.397138911,"data":"Epoch 3/5 | step 1,721/7,038 | 1.91 steps/s | loss 1.374 | lr 3.5e-04 | memory 8.2+7.4GB | 46 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":8770.739034008,"data":"Epoch 3/5 | step 1,837/7,038 | 1.91 steps/s | loss 1.374 | lr 3.5e-04 | memory 8.2+7.4GB | 45 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":8831.222544811,"data":"Epoch 3/5 | step 1,953/7,038 | 1.91 steps/s | loss 1.374 | lr 3.5e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":8891.355633043,"data":"Epoch 3/5 | step 2,064/7,038 | 1.90 steps/s | loss 1.374 | lr 3.4e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":8951.419293711,"data":"Epoch 3/5 | step 2,178/7,038 | 1.90 steps/s | loss 1.374 | lr 3.4e-04 | memory 8.2+7.4GB | 43 min left in this epoch, 2.8 h in all\n"}
+,{"stream_name":"stdout","time":9011.747748766,"data":"Epoch 3/5 | step 2,293/7,038 | 1.90 steps/s | loss 1.373 | lr 3.4e-04 | memory 8.2+7.4GB | 42 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9071.955312945,"data":"Epoch 3/5 | step 2,408/7,038 | 1.90 steps/s | loss 1.373 | lr 3.4e-04 | memory 8.2+7.4GB | 41 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9132.157370999,"data":"Epoch 3/5 | step 2,523/7,038 | 1.90 steps/s | loss 1.373 | lr 3.3e-04 | memory 8.2+7.4GB | 40 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9192.636151317,"data":"Epoch 3/5 | step 2,639/7,038 | 1.91 steps/s | loss 1.373 | lr 3.3e-04 | memory 8.2+7.4GB | 38 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9253.11891799,"data":"Epoch 3/5 | step 2,755/7,038 | 1.91 steps/s | loss 1.373 | lr 3.3e-04 | memory 8.2+7.4GB | 37 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9313.433843511,"data":"Epoch 3/5 | step 2,869/7,038 | 1.91 steps/s | loss 1.373 | lr 3.3e-04 | memory 8.2+7.4GB | 36 min left in this epoch, 2.7 h in all\n"}
+,{"stream_name":"stdout","time":9373.78725065,"data":"Epoch 3/5 | step 2,984/7,038 | 1.91 steps/s | loss 1.373 | lr 3.2e-04 | memory 8.2+7.4GB | 35 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9433.879289809,"data":"Epoch 3/5 | step 3,097/7,038 | 1.90 steps/s | loss 1.373 | lr 3.2e-04 | memory 8.2+7.4GB | 34 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9494.015059493,"data":"Epoch 3/5 | step 3,214/7,038 | 1.91 steps/s | loss 1.373 | lr 3.2e-04 | memory 8.2+7.4GB | 33 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9554.211726889,"data":"Epoch 3/5 | step 3,330/7,038 | 1.91 steps/s | loss 1.373 | lr 3.1e-04 | memory 8.2+7.4GB | 32 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9614.674590907,"data":"Epoch 3/5 | step 3,448/7,038 | 1.91 steps/s | loss 1.372 | lr 3.1e-04 | memory 8.2+7.4GB | 31 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9674.820869842,"data":"Epoch 3/5 | step 3,562/7,038 | 1.91 steps/s | loss 1.372 | lr 3.1e-04 | memory 8.2+7.4GB | 30 min left in this epoch, 2.6 h in all\n"}
+,{"stream_name":"stdout","time":9735.075408521,"data":"Epoch 3/5 | step 3,678/7,038 | 1.91 steps/s | loss 1.372 | lr 3.1e-04 | memory 8.2+7.4GB | 29 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":9795.14653273,"data":"Epoch 3/5 | step 3,795/7,038 | 1.91 steps/s | loss 1.372 | lr 3.0e-04 | memory 8.2+7.4GB | 28 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":9855.650309451,"data":"Epoch 3/5 | step 3,908/7,038 | 1.91 steps/s | loss 1.372 | lr 3.0e-04 | memory 8.2+7.4GB | 27 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":9915.902083305,"data":"Epoch 3/5 | step 4,023/7,038 | 1.91 steps/s | loss 1.372 | lr 3.0e-04 | memory 8.2+7.4GB | 26 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":9975.958615282,"data":"Epoch 3/5 | step 4,137/7,038 | 1.91 steps/s | loss 1.372 | lr 3.0e-04 | memory 8.2+7.4GB | 25 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":10036.189560891,"data":"Epoch 3/5 | step 4,253/7,038 | 1.91 steps/s | loss 1.372 | lr 2.9e-04 | memory 8.2+7.4GB | 24 min left in this epoch, 2.5 h in all\n"}
+,{"stream_name":"stdout","time":10096.206148158,"data":"Epoch 3/5 | step 4,367/7,038 | 1.91 steps/s | loss 1.372 | lr 2.9e-04 | memory 8.2+7.4GB | 23 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10156.745368414,"data":"Epoch 3/5 | step 4,483/7,038 | 1.91 steps/s | loss 1.372 | lr 2.9e-04 | memory 8.2+7.4GB | 22 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10216.909191455,"data":"Epoch 3/5 | step 4,598/7,038 | 1.91 steps/s | loss 1.372 | lr 2.8e-04 | memory 8.2+7.4GB | 21 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10276.927886134,"data":"Epoch 3/5 | step 4,714/7,038 | 1.91 steps/s | loss 1.371 | lr 2.8e-04 | memory 8.2+7.4GB | 20 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10337.387278217,"data":"Epoch 3/5 | step 4,828/7,038 | 1.91 steps/s | loss 1.371 | lr 2.8e-04 | memory 8.2+7.4GB | 19 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10397.477204549,"data":"Epoch 3/5 | step 4,942/7,038 | 1.91 steps/s | loss 1.371 | lr 2.8e-04 | memory 8.2+7.4GB | 18 min left in this epoch, 2.4 h in all\n"}
+,{"stream_name":"stdout","time":10457.902275405,"data":"Epoch 3/5 | step 5,056/7,038 | 1.91 steps/s | loss 1.371 | lr 2.7e-04 | memory 8.2+7.4GB | 17 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10517.951423034,"data":"Epoch 3/5 | step 5,172/7,038 | 1.91 steps/s | loss 1.371 | lr 2.7e-04 | memory 8.2+7.4GB | 16 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10578.45358395,"data":"Epoch 3/5 | step 5,287/7,038 | 1.91 steps/s | loss 1.371 | lr 2.7e-04 | memory 8.2+7.4GB | 15 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10638.602127261,"data":"Epoch 3/5 | step 5,403/7,038 | 1.91 steps/s | loss 1.371 | lr 2.7e-04 | memory 8.2+7.4GB | 14 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10698.679097386,"data":"Epoch 3/5 | step 5,517/7,038 | 1.91 steps/s | loss 1.371 | lr 2.6e-04 | memory 8.2+7.4GB | 13 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10758.853858672,"data":"Epoch 3/5 | step 5,633/7,038 | 1.91 steps/s | loss 1.371 | lr 2.6e-04 | memory 8.2+7.4GB | 12 min left in this epoch, 2.3 h in all\n"}
+,{"stream_name":"stdout","time":10818.93439438,"data":"Epoch 3/5 | step 5,747/7,038 | 1.91 steps/s | loss 1.370 | lr 2.6e-04 | memory 8.2+7.4GB | 11 min left in this epoch, 2.2 h in all\n"}
+,{"stream_name":"stdout","time":10879.113940999,"data":"Epoch 3/5 | step 5,865/7,038 | 1.91 steps/s | loss 1.370 | lr 2.5e-04 | memory 8.2+7.4GB | 10 min left in this epoch, 2.2 h in all\n"}
+,{"stream_name":"stdout","time":10939.363436484,"data":"Epoch 3/5 | step 5,980/7,038 | 1.91 steps/s | loss 1.370 | lr 2.5e-04 | memory 8.2+7.4GB | 9 min left in this epoch, 2.2 h in all\n"}
+,{"stream_name":"stdout","time":10999.581598086,"data":"Epoch 3/5 | step 6,095/7,038 | 1.91 steps/s | loss 1.370 | lr 2.5e-04 | memory 8.2+7.4GB | 8 min left in this epoch, 2.2 h in all\n"}
+,{"stream_name":"stdout","time":11059.769284539,"data":"Epoch 3/5 | step 6,213/7,038 | 1.91 steps/s | loss 1.370 | lr 2.5e-04 | memory 8.2+7.4GB | 7 min left in this epoch, 2.2 h in all\n"}
+,{"stream_name":"stdout","time":11119.875270461,"data":"Epoch 3/5 | step 6,329/7,038 | 1.91 steps/s | loss 1.370 | lr 2.4e-04 | memory 8.2+7.4GB | 6 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11180.038084077,"data":"Epoch 3/5 | step 6,445/7,038 | 1.91 steps/s | loss 1.370 | lr 2.4e-04 | memory 8.2+7.4GB | 5 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11240.060605747,"data":"Epoch 3/5 | step 6,561/7,038 | 1.91 steps/s | loss 1.370 | lr 2.4e-04 | memory 8.2+7.4GB | 4 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11300.524691823,"data":"Epoch 3/5 | step 6,677/7,038 | 1.91 steps/s | loss 1.370 | lr 2.3e-04 | memory 8.2+7.4GB | 3 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11360.607944928,"data":"Epoch 3/5 | step 6,793/7,038 | 1.91 steps/s | loss 1.370 | lr 2.3e-04 | memory 8.2+7.4GB | 2 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11420.912293616,"data":"Epoch 3/5 | step 6,908/7,038 | 1.91 steps/s | loss 1.369 | lr 2.3e-04 | memory 8.2+7.4GB | 1 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11481.183792782,"data":"Epoch 3/5 | step 7,021/7,038 | 1.91 steps/s | loss 1.369 | lr 2.3e-04 | memory 8.2+7.4GB | 0 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11502.29683991,"data":"Epoch 3: train loss 1.369 | valid loss 0.118 | 61.8 min\n"}
+,{"stream_name":"stdout","time":11502.296867215,"data":"  [agreement_error] ✓\n"}
+,{"stream_name":"stdout","time":11502.296872867,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":11502.296877538,"data":"    output: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":11502.296881827,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":11502.296896316,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":11502.296899697,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":11502.296903697,"data":"    output: यो सानैदेखि बहादुर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":11502.296907823,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":11502.296912914,"data":"  [no_error] ✗\n"}
+,{"stream_name":"stdout","time":11502.29691635,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":11502.296920237,"data":"    output: कोसीकै स्थानीय पानीमा भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":11502.296924074,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":11514.71053723,"data":"Epoch 4/5: 7,037 steps to go\n"}
+,{"stream_name":"stdout","time":11515.279336269,"data":"First step done in 0.6 s\n"}
+,{"stream_name":"stdout","time":11575.129115349,"data":"Epoch 4/5 | step 113/7,037 | 1.87 steps/s | loss 1.359 | lr 2.2e-04 | memory 8.2+7.4GB | 62 min left in this epoch, 2.1 h in all\n"}
+,{"stream_name":"stdout","time":11635.51270791,"data":"Epoch 4/5 | step 228/7,037 | 1.89 steps/s | loss 1.360 | lr 2.2e-04 | memory 8.2+7.4GB | 60 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11695.782857662,"data":"Epoch 4/5 | step 341/7,037 | 1.88 steps/s | loss 1.359 | lr 2.2e-04 | memory 8.2+7.4GB | 59 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11756.000090396,"data":"Epoch 4/5 | step 456/7,037 | 1.89 steps/s | loss 1.359 | lr 2.2e-04 | memory 8.2+7.4GB | 58 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11816.305253012,"data":"Epoch 4/5 | step 574/7,037 | 1.90 steps/s | loss 1.359 | lr 2.1e-04 | memory 8.2+7.4GB | 57 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11876.784474847,"data":"Epoch 4/5 | step 689/7,037 | 1.90 steps/s | loss 1.359 | lr 2.1e-04 | memory 8.2+7.4GB | 56 min left in this epoch, 2.0 h in all\n"}
+,{"stream_name":"stdout","time":11936.965804322,"data":"Epoch 4/5 | step 805/7,037 | 1.91 steps/s | loss 1.359 | lr 2.1e-04 | memory 8.2+7.4GB | 54 min left in this epoch, 1.9 h in all\n"}
+,{"stream_name":"stdout","time":11997.032668893,"data":"Epoch 4/5 | step 923/7,037 | 1.91 steps/s | loss 1.359 | lr 2.0e-04 | memory 8.2+7.4GB | 53 min left in this epoch, 1.9 h in all\n"}
+,{"stream_name":"stdout","time":12057.435628655,"data":"Epoch 4/5 | step 1,039/7,037 | 1.91 steps/s | loss 1.359 | lr 2.0e-04 | memory 8.2+7.4GB | 52 min left in this epoch, 1.9 h in all\n"}
+,{"stream_name":"stdout","time":12117.753898477,"data":"Epoch 4/5 | step 1,154/7,037 | 1.91 steps/s | loss 1.359 | lr 2.0e-04 | memory 8.2+7.4GB | 51 min left in this epoch, 1.9 h in all\n"}
+,{"stream_name":"stdout","time":12178.203343752,"data":"Epoch 4/5 | step 1,267/7,037 | 1.91 steps/s | loss 1.359 | lr 2.0e-04 | memory 8.2+7.4GB | 50 min left in this epoch, 1.9 h in all\n"}
+,{"stream_name":"stdout","time":12238.523363883,"data":"Epoch 4/5 | step 1,383/7,037 | 1.91 steps/s | loss 1.359 | lr 1.9e-04 | memory 8.2+7.4GB | 49 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12298.879358715,"data":"Epoch 4/5 | step 1,500/7,037 | 1.91 steps/s | loss 1.359 | lr 1.9e-04 | memory 8.2+7.4GB | 48 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12358.896965993,"data":"Epoch 4/5 | step 1,613/7,037 | 1.91 steps/s | loss 1.359 | lr 1.9e-04 | memory 8.2+7.4GB | 47 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12418.924244115,"data":"Epoch 4/5 | step 1,729/7,037 | 1.91 steps/s | loss 1.359 | lr 1.9e-04 | memory 8.2+7.4GB | 46 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12479.251716153,"data":"Epoch 4/5 | step 1,847/7,037 | 1.91 steps/s | loss 1.359 | lr 1.8e-04 | memory 8.2+7.4GB | 45 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12539.396675993,"data":"Epoch 4/5 | step 1,960/7,037 | 1.91 steps/s | loss 1.359 | lr 1.8e-04 | memory 8.2+7.4GB | 44 min left in this epoch, 1.8 h in all\n"}
+,{"stream_name":"stdout","time":12599.52912627,"data":"Epoch 4/5 | step 2,076/7,037 | 1.91 steps/s | loss 1.359 | lr 1.8e-04 | memory 8.2+7.4GB | 43 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12659.699940268,"data":"Epoch 4/5 | step 2,189/7,037 | 1.91 steps/s | loss 1.359 | lr 1.8e-04 | memory 8.2+7.4GB | 42 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12720.16304426,"data":"Epoch 4/5 | step 2,305/7,037 | 1.91 steps/s | loss 1.359 | lr 1.7e-04 | memory 8.2+7.4GB | 41 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12780.637676354,"data":"Epoch 4/5 | step 2,422/7,037 | 1.91 steps/s | loss 1.359 | lr 1.7e-04 | memory 8.2+7.4GB | 40 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12840.724152829,"data":"Epoch 4/5 | step 2,538/7,037 | 1.91 steps/s | loss 1.359 | lr 1.7e-04 | memory 8.2+7.4GB | 39 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12900.967757447,"data":"Epoch 4/5 | step 2,654/7,037 | 1.91 steps/s | loss 1.359 | lr 1.7e-04 | memory 8.2+7.4GB | 38 min left in this epoch, 1.7 h in all\n"}
+,{"stream_name":"stdout","time":12961.07440922,"data":"Epoch 4/5 | step 2,769/7,037 | 1.91 steps/s | loss 1.359 | lr 1.6e-04 | memory 8.2+7.4GB | 37 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13021.533168968,"data":"Epoch 4/5 | step 2,884/7,037 | 1.91 steps/s | loss 1.359 | lr 1.6e-04 | memory 8.2+7.4GB | 36 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13082.359108685,"data":"Epoch 4/5 | step 3,001/7,037 | 1.91 steps/s | loss 1.359 | lr 1.6e-04 | memory 8.2+7.4GB | 35 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13142.602149592,"data":"Epoch 4/5 | step 3,114/7,037 | 1.91 steps/s | loss 1.359 | lr 1.6e-04 | memory 8.2+7.4GB | 34 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13202.678394988,"data":"Epoch 4/5 | step 3,231/7,037 | 1.91 steps/s | loss 1.359 | lr 1.5e-04 | memory 8.2+7.4GB | 33 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13263.038276448,"data":"Epoch 4/5 | step 3,348/7,037 | 1.91 steps/s | loss 1.359 | lr 1.5e-04 | memory 8.2+7.4GB | 32 min left in this epoch, 1.6 h in all\n"}
+,{"stream_name":"stdout","time":13323.519654272,"data":"Epoch 4/5 | step 3,464/7,037 | 1.92 steps/s | loss 1.359 | lr 1.5e-04 | memory 8.2+7.4GB | 31 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13384.017347717,"data":"Epoch 4/5 | step 3,578/7,037 | 1.91 steps/s | loss 1.359 | lr 1.5e-04 | memory 8.2+7.4GB | 30 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13444.061059249,"data":"Epoch 4/5 | step 3,695/7,037 | 1.92 steps/s | loss 1.359 | lr 1.4e-04 | memory 8.2+7.4GB | 29 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13504.11922214,"data":"Epoch 4/5 | step 3,809/7,037 | 1.91 steps/s | loss 1.359 | lr 1.4e-04 | memory 8.2+7.4GB | 28 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13564.179389275,"data":"Epoch 4/5 | step 3,924/7,037 | 1.91 steps/s | loss 1.359 | lr 1.4e-04 | memory 8.2+7.4GB | 27 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13624.590954101,"data":"Epoch 4/5 | step 4,035/7,037 | 1.91 steps/s | loss 1.359 | lr 1.4e-04 | memory 8.2+7.4GB | 26 min left in this epoch, 1.5 h in all\n"}
+,{"stream_name":"stdout","time":13684.669409582,"data":"Epoch 4/5 | step 4,148/7,037 | 1.91 steps/s | loss 1.359 | lr 1.3e-04 | memory 8.2+7.4GB | 25 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":13745.109702389,"data":"Epoch 4/5 | step 4,263/7,037 | 1.91 steps/s | loss 1.359 | lr 1.3e-04 | memory 8.2+7.4GB | 24 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":13805.165272446,"data":"Epoch 4/5 | step 4,378/7,037 | 1.91 steps/s | loss 1.359 | lr 1.3e-04 | memory 8.2+7.4GB | 23 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":13865.27627721,"data":"Epoch 4/5 | step 4,493/7,037 | 1.91 steps/s | loss 1.359 | lr 1.3e-04 | memory 8.2+7.4GB | 22 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":13925.733212987,"data":"Epoch 4/5 | step 4,608/7,037 | 1.91 steps/s | loss 1.359 | lr 1.3e-04 | memory 8.2+7.4GB | 21 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":13986.053137499,"data":"Epoch 4/5 | step 4,724/7,037 | 1.91 steps/s | loss 1.359 | lr 1.2e-04 | memory 8.2+7.4GB | 20 min left in this epoch, 1.4 h in all\n"}
+,{"stream_name":"stdout","time":14046.074459325,"data":"Epoch 4/5 | step 4,835/7,037 | 1.91 steps/s | loss 1.359 | lr 1.2e-04 | memory 8.2+7.4GB | 19 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14106.495181299,"data":"Epoch 4/5 | step 4,951/7,037 | 1.91 steps/s | loss 1.358 | lr 1.2e-04 | memory 8.2+7.4GB | 18 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14166.656776569,"data":"Epoch 4/5 | step 5,065/7,037 | 1.91 steps/s | loss 1.358 | lr 1.2e-04 | memory 8.2+7.4GB | 17 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14227.09415914,"data":"Epoch 4/5 | step 5,179/7,037 | 1.91 steps/s | loss 1.358 | lr 1.1e-04 | memory 8.2+7.4GB | 16 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14287.295182669,"data":"Epoch 4/5 | step 5,293/7,037 | 1.91 steps/s | loss 1.358 | lr 1.1e-04 | memory 8.2+7.4GB | 15 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14347.645953379,"data":"Epoch 4/5 | step 5,408/7,037 | 1.91 steps/s | loss 1.358 | lr 1.1e-04 | memory 8.2+7.4GB | 14 min left in this epoch, 1.3 h in all\n"}
+,{"stream_name":"stdout","time":14407.70937997,"data":"Epoch 4/5 | step 5,524/7,037 | 1.91 steps/s | loss 1.358 | lr 1.1e-04 | memory 8.2+7.4GB | 13 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14467.911443461,"data":"Epoch 4/5 | step 5,638/7,037 | 1.91 steps/s | loss 1.358 | lr 1.1e-04 | memory 8.2+7.4GB | 12 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14527.998227156,"data":"Epoch 4/5 | step 5,751/7,037 | 1.91 steps/s | loss 1.358 | lr 1.0e-04 | memory 8.2+7.4GB | 11 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14588.241363791,"data":"Epoch 4/5 | step 5,865/7,037 | 1.91 steps/s | loss 1.358 | lr 1.0e-04 | memory 8.2+7.4GB | 10 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14648.575475938,"data":"Epoch 4/5 | step 5,979/7,037 | 1.91 steps/s | loss 1.358 | lr 1.0e-04 | memory 8.2+7.4GB | 9 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14708.63467746,"data":"Epoch 4/5 | step 6,095/7,037 | 1.91 steps/s | loss 1.358 | lr 9.8e-05 | memory 8.2+7.4GB | 8 min left in this epoch, 1.2 h in all\n"}
+,{"stream_name":"stdout","time":14768.732684025,"data":"Epoch 4/5 | step 6,210/7,037 | 1.91 steps/s | loss 1.358 | lr 9.6e-05 | memory 8.2+7.4GB | 7 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":14829.198148471,"data":"Epoch 4/5 | step 6,326/7,037 | 1.91 steps/s | loss 1.358 | lr 9.4e-05 | memory 8.2+7.4GB | 6 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":14889.210899213,"data":"Epoch 4/5 | step 6,441/7,037 | 1.91 steps/s | loss 1.358 | lr 9.2e-05 | memory 8.2+7.4GB | 5 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":14949.540787767,"data":"Epoch 4/5 | step 6,556/7,037 | 1.91 steps/s | loss 1.358 | lr 9.0e-05 | memory 8.2+7.4GB | 4 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":15009.660768671,"data":"Epoch 4/5 | step 6,671/7,037 | 1.91 steps/s | loss 1.358 | lr 8.8e-05 | memory 8.2+7.4GB | 3 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":15070.203224166,"data":"Epoch 4/5 | step 6,789/7,037 | 1.91 steps/s | loss 1.358 | lr 8.6e-05 | memory 8.2+7.4GB | 2 min left in this epoch, 1.1 h in all\n"}
+,{"stream_name":"stdout","time":15130.681595637,"data":"Epoch 4/5 | step 6,905/7,037 | 1.91 steps/s | loss 1.357 | lr 8.4e-05 | memory 8.2+7.4GB | 1 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15190.81930551,"data":"Epoch 4/5 | step 7,019/7,037 | 1.91 steps/s | loss 1.357 | lr 8.3e-05 | memory 8.2+7.4GB | 0 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15212.602655526,"data":"Epoch 4: train loss 1.357 | valid loss 0.116 | 61.8 min\n"}
+,{"stream_name":"stdout","time":15212.602693031,"data":"  [agreement_error] ✓\n"}
+,{"stream_name":"stdout","time":15212.602698756,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":15212.602703377,"data":"    output: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":15212.602707889,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":15212.60271249,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":15212.602716693,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":15212.602721628,"data":"    output: यो सानैदेखि बहादुर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":15212.602726674,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":15212.602733252,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":15212.602737509,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":15212.602742077,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":15212.602746449,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":15224.754178652,"data":"Epoch 5/5: 7,038 steps to go\n"}
+,{"stream_name":"stdout","time":15225.301493095,"data":"First step done in 0.6 s\n"}
+,{"stream_name":"stdout","time":15285.164998441,"data":"Epoch 5/5 | step 112/7,038 | 1.85 steps/s | loss 1.350 | lr 8.1e-05 | memory 8.2+7.4GB | 62 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15345.181879956,"data":"Epoch 5/5 | step 226/7,038 | 1.88 steps/s | loss 1.351 | lr 7.9e-05 | memory 8.2+7.4GB | 60 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15405.51400152,"data":"Epoch 5/5 | step 344/7,038 | 1.90 steps/s | loss 1.352 | lr 7.7e-05 | memory 8.2+7.4GB | 59 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15466.010923849,"data":"Epoch 5/5 | step 459/7,038 | 1.90 steps/s | loss 1.353 | lr 7.5e-05 | memory 8.2+7.4GB | 58 min left in this epoch, 1.0 h in all\n"}
+,{"stream_name":"stdout","time":15526.393053886,"data":"Epoch 5/5 | step 576/7,038 | 1.91 steps/s | loss 1.353 | lr 7.4e-05 | memory 8.2+7.4GB | 56 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15586.884988663,"data":"Epoch 5/5 | step 693/7,038 | 1.91 steps/s | loss 1.353 | lr 7.2e-05 | memory 8.2+7.4GB | 55 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15647.333626632,"data":"Epoch 5/5 | step 811/7,038 | 1.92 steps/s | loss 1.352 | lr 7.0e-05 | memory 8.2+7.4GB | 54 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15707.42594433,"data":"Epoch 5/5 | step 926/7,038 | 1.92 steps/s | loss 1.352 | lr 6.9e-05 | memory 8.2+7.4GB | 53 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15767.936765437,"data":"Epoch 5/5 | step 1,041/7,038 | 1.92 steps/s | loss 1.352 | lr 6.7e-05 | memory 8.2+7.4GB | 52 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15828.135825318,"data":"Epoch 5/5 | step 1,156/7,038 | 1.92 steps/s | loss 1.352 | lr 6.5e-05 | memory 8.2+7.4GB | 51 min left in this epoch, 0.9 h in all\n"}
+,{"stream_name":"stdout","time":15888.227192565,"data":"Epoch 5/5 | step 1,270/7,038 | 1.91 steps/s | loss 1.351 | lr 6.4e-05 | memory 8.2+7.4GB | 50 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":15948.710701663,"data":"Epoch 5/5 | step 1,384/7,038 | 1.91 steps/s | loss 1.351 | lr 6.2e-05 | memory 8.2+7.4GB | 49 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":16009.240701607,"data":"Epoch 5/5 | step 1,499/7,038 | 1.91 steps/s | loss 1.351 | lr 6.1e-05 | memory 8.2+7.4GB | 48 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":16069.442783923,"data":"Epoch 5/5 | step 1,613/7,038 | 1.91 steps/s | loss 1.351 | lr 6.0e-05 | memory 8.2+7.4GB | 47 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":16129.751805813,"data":"Epoch 5/5 | step 1,728/7,038 | 1.91 steps/s | loss 1.351 | lr 5.8e-05 | memory 8.2+7.4GB | 46 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":16189.979028655,"data":"Epoch 5/5 | step 1,843/7,038 | 1.91 steps/s | loss 1.351 | lr 5.7e-05 | memory 8.2+7.4GB | 45 min left in this epoch, 0.8 h in all\n"}
+,{"stream_name":"stdout","time":16250.15109775,"data":"Epoch 5/5 | step 1,958/7,038 | 1.91 steps/s | loss 1.351 | lr 5.5e-05 | memory 8.2+7.4GB | 44 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16310.380345676,"data":"Epoch 5/5 | step 2,073/7,038 | 1.91 steps/s | loss 1.351 | lr 5.4e-05 | memory 8.2+7.4GB | 43 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16370.653008744,"data":"Epoch 5/5 | step 2,189/7,038 | 1.91 steps/s | loss 1.351 | lr 5.3e-05 | memory 8.2+7.4GB | 42 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16430.74940584,"data":"Epoch 5/5 | step 2,301/7,038 | 1.91 steps/s | loss 1.351 | lr 5.2e-05 | memory 8.2+7.4GB | 41 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16491.169659412,"data":"Epoch 5/5 | step 2,419/7,038 | 1.91 steps/s | loss 1.351 | lr 5.0e-05 | memory 8.2+7.4GB | 40 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16551.378879419,"data":"Epoch 5/5 | step 2,533/7,038 | 1.91 steps/s | loss 1.351 | lr 4.9e-05 | memory 8.2+7.4GB | 39 min left in this epoch, 0.7 h in all\n"}
+,{"stream_name":"stdout","time":16611.857708631,"data":"Epoch 5/5 | step 2,649/7,038 | 1.91 steps/s | loss 1.351 | lr 4.8e-05 | memory 8.2+7.4GB | 38 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16672.384409341,"data":"Epoch 5/5 | step 2,764/7,038 | 1.91 steps/s | loss 1.351 | lr 4.7e-05 | memory 8.2+7.4GB | 37 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16732.613091897,"data":"Epoch 5/5 | step 2,877/7,038 | 1.91 steps/s | loss 1.351 | lr 4.6e-05 | memory 8.2+7.4GB | 36 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16793.061002263,"data":"Epoch 5/5 | step 2,993/7,038 | 1.91 steps/s | loss 1.351 | lr 4.4e-05 | memory 8.2+7.4GB | 35 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16853.315905874,"data":"Epoch 5/5 | step 3,106/7,038 | 1.91 steps/s | loss 1.351 | lr 4.3e-05 | memory 8.2+7.4GB | 34 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16913.702642958,"data":"Epoch 5/5 | step 3,219/7,038 | 1.91 steps/s | loss 1.351 | lr 4.2e-05 | memory 8.2+7.4GB | 33 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":16974.071285442,"data":"Epoch 5/5 | step 3,335/7,038 | 1.91 steps/s | loss 1.351 | lr 4.1e-05 | memory 8.2+7.4GB | 32 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17034.237229567,"data":"Epoch 5/5 | step 3,450/7,038 | 1.91 steps/s | loss 1.351 | lr 4.0e-05 | memory 8.2+7.4GB | 31 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17094.696817829,"data":"Epoch 5/5 | step 3,566/7,038 | 1.91 steps/s | loss 1.351 | lr 3.9e-05 | memory 8.2+7.4GB | 30 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17154.843876787,"data":"Epoch 5/5 | step 3,681/7,038 | 1.91 steps/s | loss 1.351 | lr 3.8e-05 | memory 8.2+7.4GB | 29 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17214.930973687,"data":"Epoch 5/5 | step 3,795/7,038 | 1.91 steps/s | loss 1.351 | lr 3.8e-05 | memory 8.2+7.4GB | 28 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17275.298127019,"data":"Epoch 5/5 | step 3,912/7,038 | 1.91 steps/s | loss 1.351 | lr 3.7e-05 | memory 8.2+7.4GB | 27 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":17335.300400048,"data":"Epoch 5/5 | step 4,026/7,038 | 1.91 steps/s | loss 1.351 | lr 3.6e-05 | memory 8.2+7.4GB | 26 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17395.462700074,"data":"Epoch 5/5 | step 4,138/7,038 | 1.91 steps/s | loss 1.351 | lr 3.5e-05 | memory 8.2+7.4GB | 25 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17455.864461358,"data":"Epoch 5/5 | step 4,254/7,038 | 1.91 steps/s | loss 1.351 | lr 3.4e-05 | memory 8.2+7.4GB | 24 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17515.935507289,"data":"Epoch 5/5 | step 4,371/7,038 | 1.91 steps/s | loss 1.351 | lr 3.4e-05 | memory 8.2+7.4GB | 23 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17576.251655454,"data":"Epoch 5/5 | step 4,487/7,038 | 1.91 steps/s | loss 1.351 | lr 3.3e-05 | memory 8.2+7.4GB | 22 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17636.3751992,"data":"Epoch 5/5 | step 4,603/7,038 | 1.91 steps/s | loss 1.351 | lr 3.2e-05 | memory 8.2+7.4GB | 21 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":17696.41963926,"data":"Epoch 5/5 | step 4,718/7,038 | 1.91 steps/s | loss 1.351 | lr 3.1e-05 | memory 8.2+7.4GB | 20 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":17756.458202594,"data":"Epoch 5/5 | step 4,833/7,038 | 1.91 steps/s | loss 1.351 | lr 3.1e-05 | memory 8.2+7.4GB | 19 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":17816.467172065,"data":"Epoch 5/5 | step 4,946/7,038 | 1.91 steps/s | loss 1.351 | lr 3.0e-05 | memory 8.2+7.4GB | 18 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":17876.947930186,"data":"Epoch 5/5 | step 5,059/7,038 | 1.91 steps/s | loss 1.351 | lr 3.0e-05 | memory 8.2+7.4GB | 17 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":17937.368385446,"data":"Epoch 5/5 | step 5,177/7,038 | 1.91 steps/s | loss 1.351 | lr 2.9e-05 | memory 8.2+7.4GB | 16 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":17997.622033354,"data":"Epoch 5/5 | step 5,291/7,038 | 1.91 steps/s | loss 1.351 | lr 2.9e-05 | memory 8.2+7.4GB | 15 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":18058.147641912,"data":"Epoch 5/5 | step 5,406/7,038 | 1.91 steps/s | loss 1.351 | lr 2.8e-05 | memory 8.2+7.4GB | 14 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18118.157631207,"data":"Epoch 5/5 | step 5,523/7,038 | 1.91 steps/s | loss 1.351 | lr 2.8e-05 | memory 8.2+7.4GB | 13 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18178.431710562,"data":"Epoch 5/5 | step 5,637/7,038 | 1.91 steps/s | loss 1.351 | lr 2.7e-05 | memory 8.2+7.4GB | 12 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18238.85145034,"data":"Epoch 5/5 | step 5,753/7,038 | 1.91 steps/s | loss 1.351 | lr 2.7e-05 | memory 8.2+7.4GB | 11 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18298.859677929,"data":"Epoch 5/5 | step 5,865/7,038 | 1.91 steps/s | loss 1.351 | lr 2.7e-05 | memory 8.2+7.4GB | 10 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18358.953029983,"data":"Epoch 5/5 | step 5,979/7,038 | 1.91 steps/s | loss 1.351 | lr 2.6e-05 | memory 8.2+7.4GB | 9 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":18419.327116038,"data":"Epoch 5/5 | step 6,094/7,038 | 1.91 steps/s | loss 1.351 | lr 2.6e-05 | memory 8.2+7.4GB | 8 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18479.44291372,"data":"Epoch 5/5 | step 6,207/7,038 | 1.91 steps/s | loss 1.351 | lr 2.6e-05 | memory 8.2+7.4GB | 7 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18539.617400933,"data":"Epoch 5/5 | step 6,324/7,038 | 1.91 steps/s | loss 1.351 | lr 2.6e-05 | memory 8.2+7.4GB | 6 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18599.756427573,"data":"Epoch 5/5 | step 6,438/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 5 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18660.259710833,"data":"Epoch 5/5 | step 6,554/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 4 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18720.757663823,"data":"Epoch 5/5 | step 6,669/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 3 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":18781.010832053,"data":"Epoch 5/5 | step 6,783/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 2 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":18841.471146269,"data":"Epoch 5/5 | step 6,902/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 1 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":18901.56583464,"data":"Epoch 5/5 | step 7,016/7,038 | 1.91 steps/s | loss 1.351 | lr 2.5e-05 | memory 8.2+7.4GB | 0 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":18924.949525513,"data":"Epoch 5: train loss 1.351 | valid loss 0.114 | 61.9 min\n"}
+,{"stream_name":"stdout","time":18924.949583411,"data":"  [agreement_error] ✓\n"}
+,{"stream_name":"stdout","time":18924.949621864,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":18924.949627578,"data":"    output: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":18924.94963137,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":18924.949634759,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":18924.949638175,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":18924.949641875,"data":"    output: यो सानैदेखि बहादुर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":18924.949645669,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":18924.949650619,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":18924.949653921,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":18924.949658121,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":18924.949662175,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":18925.351098659,"data":"Loaded the best model, from epoch 5\n"}
+,{"stream_name":"stdout","time":19233.772689065,"data":"No small-model scores at /kaggle/transformer/artifacts/test_scores.csv, so there is nothing to compare with.\n"}
+,{"stream_name":"stdout","time":19234.135561208,"data":"agreement_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135623902,"data":"  input:  सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गर्यौ ।\n"}
+,{"stream_name":"stdout","time":19234.135632121,"data":"  output: सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गरे ।\n"}
+,{"stream_name":"stdout","time":19234.135637388,"data":"  target: सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गरे ।\n"}
+,{"stream_name":"stdout","time":19234.135642562,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135646646,"data":"auxiliary_verb_missing ✓\n"}
+,{"stream_name":"stdout","time":19234.135651161,"data":"  input:  चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको प्रयो पनि सुरु गरेको ।\n"}
+,{"stream_name":"stdout","time":19234.135656694,"data":"  output: चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको प्रयो पनि सुरु गरेको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135676284,"data":"  target: चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको प्रयो पनि सुरु गरेको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135687122,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135702503,"data":"case_marker_error ✓\n"}
+,{"stream_name":"stdout","time":19234.13570637,"data":"  input:  मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानकी लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135713512,"data":"  output: मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानका लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135719168,"data":"  target: मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानका लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135724505,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135727663,"data":"homophones_error ✓\n"}
+,{"stream_name":"stdout","time":19234.13573096,"data":"  input:  त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तिन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":19234.135735782,"data":"  output: त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तीन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":19234.13574041,"data":"  target: त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तीन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":19234.135744983,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135748087,"data":"main_verb_missing ✗\n"}
+,{"stream_name":"stdout","time":19234.13575136,"data":"  input:  उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने हो ।\n"}
+,{"stream_name":"stdout","time":19234.135755366,"data":"  output: उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने हो ।\n"}
+,{"stream_name":"stdout","time":19234.135759819,"data":"  target: उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने भनेको हो ।\n"}
+,{"stream_name":"stdout","time":19234.135768025,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135771532,"data":"multi_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135775507,"data":"  input:  बाटो काट्न जेब्रा आइरहेको छ क्रस नभएको गुनासोहरु बढी ?\n"}
+,{"stream_name":"stdout","time":19234.135785287,"data":"  output: बाटो काट्न जेब्रा क्रस नभएको गुनासोहरु बढी आइरहेको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135800775,"data":"  target: बाटो काट्न जेब्रा क्रस नभएको गुनासोहरु बढी आइरहेको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135805317,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135809276,"data":"no_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135813243,"data":"  input:  मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":19234.135818147,"data":"  output: मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":19234.135822196,"data":"  target: मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":19234.135826225,"data":"\n"}
+,{"stream_name":"stdout","time":19234.1358293,"data":"punctuation_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135832542,"data":"  input:  मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ\n"}
+,{"stream_name":"stdout","time":19234.135837039,"data":"  output: मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135842079,"data":"  target: मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ ।\n"}
+,{"stream_name":"stdout","time":19234.135846591,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135849672,"data":"sentence_structure_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135853022,"data":"  input:  संसदको अर्थ दिएको छ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन।\n"}
+,{"stream_name":"stdout","time":19234.135857473,"data":"  output: संसदको अर्थ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन दिएको छ।\n"}
+,{"stream_name":"stdout","time":19234.135861849,"data":"  target: संसदको अर्थ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन दिएको छ।\n"}
+,{"stream_name":"stdout","time":19234.135869699,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135874678,"data":"spelling_error ✓\n"}
+,{"stream_name":"stdout","time":19234.135881893,"data":"  input:  त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रूप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":19234.135897463,"data":"  output: त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रुप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":19234.135902353,"data":"  target: त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रुप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":19234.13590656,"data":"\n"}
+,{"stream_name":"stdout","time":19234.135910211,"data":"verb_inflections ✓\n"}
+,{"stream_name":"stdout","time":19234.135914238,"data":"  input:  उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्नेछ व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":19234.135924396,"data":"  output: उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्ने व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":19234.135929731,"data":"  target: उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्ने व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":19234.135933279,"data":"\n"}
+,{"stream_name":"stdout","time":19234.40996521,"data":"Saved:\n"}
+,{"stream_name":"stdout","time":19234.409998284,"data":"  best.pt                   210.4 MB\n"}
+,{"stream_name":"stdout","time":19234.410006768,"data":"  history.json                0.0 MB\n"}
+,{"stream_name":"stdout","time":19234.410010661,"data":"  last.pt                   629.3 MB\n"}
+,{"stream_name":"stdout","time":19234.410014244,"data":"  nepali_sp.model             0.5 MB\n"}
+,{"stream_name":"stdout","time":19234.410017125,"data":"  nepali_sp.vocab             0.5 MB\n"}
+,{"stream_name":"stdout","time":19234.410019984,"data":"  test_predictions.csv       14.4 MB\n"}
+,{"stream_name":"stdout","time":19234.410023056,"data":"  test_scores.csv             0.0 MB\n"}
+,{"stream_name":"stdout","time":19234.53976446,"data":"input:  म भात खान्छ ।\n"}
+,{"stream_name":"stdout","time":19234.539801387,"data":"output: म भात खान्छु । \n"}
+,{"stream_name":"stdout","time":19234.539806508,"data":"\n"}
+,{"stream_name":"stdout","time":19234.539810107,"data":"input:  हामी हिजो स्कूल गयो ।\n"}
+,{"stream_name":"stdout","time":19234.539814175,"data":"output: हामी हिजो स्कूल गयौं । \n"}
+,{"stream_name":"stdout","time":19234.53981811,"data":"\n"}
+,{"stream_name":"stdout","time":19234.539821654,"data":"input:  उहाँ भोलि घर जान्छ ।\n"}
+,{"stream_name":"stdout","time":19234.539825552,"data":"output: उहाँ भोलि घर जानुहुन्छ । \n"}
+,{"stream_name":"stdout","time":19234.539830494,"data":"\n"}
+,{"stream_name":"stdout","time":19234.53983464,"data":"input:  मेरो दिदी डाक्टर हुनुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":19234.539852021,"data":"output: मेरी दिदी डाक्टर हुनुहुन्छ । \n"}
+,{"stream_name":"stdout","time":19234.539856347,"data":"\n"}
+,{"stream_name":"stdout","time":19234.539860014,"data":"input:  नेपालको राजधानी काठमाडौ हो ।\n"}
+,{"stream_name":"stdout","time":19234.539871468,"data":"output: नेपालको राजधानी काठमाडौं हो । \n"}
+,{"stream_name":"stdout","time":19234.539875587,"data":"\n"}
+,{"stream_name":"stdout","time":19234.539879004,"data":"input:  आज मौसम राम्रो छ ।\n"}
+,{"stream_name":"stdout","time":19234.539882742,"data":"output: आज मौसम राम्रो छ । (unchanged)\n"}
+,{"stream_name":"stdout","time":19234.53988661,"data":"\n"}
+,{"stream_name":"stderr","time":19240.749421483,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19240.749460116,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19240.904098488,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19240.904159232,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19241.635545778,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19241.781982148,"data":"[NbConvertApp] Writing 232796 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19244.269597666,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19244.982115701,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":19244.982152024,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":19244.982554188,"data":"[NbConvertApp] Writing 580265 bytes to __results__.html\n"}
+]

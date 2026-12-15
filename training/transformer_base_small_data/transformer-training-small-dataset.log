@@ -1,0 +1,309 @@
+[{"stream_name":"stderr","time":12.024211217,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.024277803,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.024297517,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.024301832,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.766181339,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.766236438,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.766241946,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.766245835,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.498768677,"data":"On Kaggle:     True\n"}
+,{"stream_name":"stdout","time":34.498806411,"data":"Data:          /kaggle/input/datasets/highcodger10/training-corpus-ngec/splits\n"}
+,{"stream_name":"stdout","time":34.498814421,"data":"Run A scores:  not found\n"}
+,{"stream_name":"stdout","time":34.498818371,"data":"Run C scores:  not found\n"}
+,{"stream_name":"stdout","time":34.498822549,"data":"Copied from:   nothing, no earlier run attached\n"}
+,{"stream_name":"stdout","time":34.830712418,"data":"PyTorch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":34.830767547,"data":"Device:  cuda\n"}
+,{"stream_name":"stdout","time":34.830773519,"data":"GPU 0:   Tesla T4 (16 GB)\n"}
+,{"stream_name":"stdout","time":34.830776912,"data":"GPU 1:   Tesla T4 (16 GB)\n"}
+,{"stream_name":"stdout","time":34.830780444,"data":"Training on 2 GPUs, 2,048 tokens per GPU per step\n"}
+,{"stream_name":"stdout","time":34.830784847,"data":"Direct GPU-to-GPU access: available\n"}
+,{"stream_name":"stdout","time":34.830788618,"data":"NCCL_P2P_DISABLE: 1\n"}
+,{"stream_name":"stdout","time":34.830792737,"data":"Data:    /kaggle/input/datasets/highcodger10/training-corpus-ngec/splits\n"}
+,{"stream_name":"stdout","time":53.810626269,"data":"agreement_error\n"}
+,{"stream_name":"stdout","time":53.810682744,"data":"  input:  जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुँ ।\n"}
+,{"stream_name":"stdout","time":53.810692896,"data":"  target: जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुन् ।\n"}
+,{"stream_name":"stdout","time":53.810712292,"data":"\n"}
+,{"stream_name":"stdout","time":53.810717547,"data":"auxiliary_verb_missing\n"}
+,{"stream_name":"stdout","time":53.810723025,"data":"  input:  ब्युरोले उनलाई फैसला कार्यान्वयनको लागि काठमाडौं जिल्ला अदालतमा पेश गरेको।\n"}
+,{"stream_name":"stdout","time":53.810759744,"data":"  target: ब्युरोले उनलाई फैसला कार्यान्वयनको लागि काठमाडौं जिल्ला अदालतमा पेश गरेको थियो।\n"}
+,{"stream_name":"stdout","time":53.810768086,"data":"\n"}
+,{"stream_name":"stdout","time":53.810772259,"data":"case_marker_error\n"}
+,{"stream_name":"stdout","time":53.810777546,"data":"  input:  एग्रो फार्मले २० लाख रुपैयाँ बुझाएपछि नगरपालिका छुट्टै कारबाही प्रक्रिया अगाडि नबढाएको प्रमुख प्रशासकीय अधिकृत ईश्वरीप्रसाद पाण्डेले बताए ।\n"}
+,{"stream_name":"stdout","time":53.810797765,"data":"  target: एग्रो फार्मले २० लाख रुपैयाँ बुझाएपछि नगरपालिकाले छुट्टै कारबाही प्रक्रिया अगाडि नबढाएको प्रमुख प्रशासकीय अधिकृत ईश्वरीप्रसाद पाण्डेले बताए ।\n"}
+,{"stream_name":"stdout","time":53.810803133,"data":"\n"}
+,{"stream_name":"stdout","time":53.810806501,"data":"homophones_error\n"}
+,{"stream_name":"stdout","time":53.810809867,"data":"  input:  जिल्लाका राजनीतिक दलहरूले आचारसंहिता उल्लंघन नगर्ने प्रतिवद्धता जनाएको भय पनि उनीहरूले उल्लंघन गर्दै निर्वाचन प्रचारप्रसार गरिरहेका छन्।\n"}
+,{"stream_name":"stdout","time":53.810817667,"data":"  target: जिल्लाका राजनीतिक दलहरूले आचारसंहिता उल्लंघन नगर्ने प्रतिवद्धता जनाएको भए पनि उनीहरूले उल्लंघन गर्दै निर्वाचन प्रचारप्रसार गरिरहेका छन्।\n"}
+,{"stream_name":"stdout","time":53.810822891,"data":"\n"}
+,{"stream_name":"stdout","time":53.810826554,"data":"main_verb_missing\n"}
+,{"stream_name":"stdout","time":53.810830557,"data":"  input:  उनका पति काठमाडौंमा सुरक्षा गार्डको काम।\n"}
+,{"stream_name":"stdout","time":53.810834868,"data":"  target: उनका पति काठमाडौंमा सुरक्षा गार्डको काम गर्थे।\n"}
+,{"stream_name":"stdout","time":53.810838497,"data":"\n"}
+,{"stream_name":"stdout","time":53.810841871,"data":"multi_error\n"}
+,{"stream_name":"stdout","time":53.810845415,"data":"  input:  ८६.१ ओभरमा ५ ओभरको क्षतीमा ४२२ रन बनाएर गर्योय पारामाटाले डिक्लेयर?\n"}
+,{"stream_name":"stdout","time":53.810849715,"data":"  target: ८६.१ ओभरमा ५ ओभरको क्षतिमा ४२२ रन बनाएर पारामाटाले डिक्लेयर गर्योय।\n"}
+,{"stream_name":"stdout","time":53.810854403,"data":"\n"}
+,{"stream_name":"stdout","time":53.810858648,"data":"no_error\n"}
+,{"stream_name":"stdout","time":53.810862727,"data":"  input:  दुवै विधेयकलाई एक–दुई दिनमै मन्त्रिपरिषद् र प्रदेशसभामा पठाउने तयारीमा रहेको उनको भनाइ छ ।\n"}
+,{"stream_name":"stdout","time":53.810867803,"data":"  target: दुवै विधेयकलाई एक–दुई दिनमै मन्त्रिपरिषद् र प्रदेशसभामा पठाउने तयारीमा रहेको उनको भनाइ छ ।\n"}
+,{"stream_name":"stdout","time":53.810872762,"data":"\n"}
+,{"stream_name":"stdout","time":53.810876695,"data":"punctuation_error\n"}
+,{"stream_name":"stdout","time":53.810885032,"data":"  input:  सुरुङभित्रको काम पनि लगभग सकिने क्रममा छ\n"}
+,{"stream_name":"stdout","time":53.810889503,"data":"  target: सुरुङभित्रको काम पनि लगभग सकिने क्रममा छ ।\n"}
+,{"stream_name":"stdout","time":53.81089468,"data":"\n"}
+,{"stream_name":"stdout","time":53.810898097,"data":"sentence_structure_error\n"}
+,{"stream_name":"stdout","time":53.810902341,"data":"  input:  हिएरोले पहिलो खेलमै पोर्चुगलको सामना गर्देछन्, यो हो अर्को रोचक कुरा ।\n"}
+,{"stream_name":"stdout","time":53.810907066,"data":"  target: हिएरोले पहिलो खेलमै पोर्चुगलको सामना गर्देछन्, यो अर्को रोचक कुरा हो ।\n"}
+,{"stream_name":"stdout","time":53.810911347,"data":"\n"}
+,{"stream_name":"stdout","time":53.810914525,"data":"spelling_error\n"}
+,{"stream_name":"stdout","time":53.810917961,"data":"  input:  प्रधानमन्त्री केपी षर्मा ओलीको सरकार बन्ने बेलामा यस्तै भरोसाका अनेकन् पुरियाहरू बाँडिएको थियो।\n"}
+,{"stream_name":"stdout","time":53.810922722,"data":"  target: प्रधानमन्त्री केपी शर्मा ओलीको सरकार बन्ने बेलामा यस्तै भरोसाका अनेकन् पुरियाहरू बाँडिएको थियो।\n"}
+,{"stream_name":"stdout","time":53.810927479,"data":"\n"}
+,{"stream_name":"stdout","time":53.810930787,"data":"verb_inflections\n"}
+,{"stream_name":"stdout","time":53.810934505,"data":"  input:  उनले सर्तअनुसार काम नगर्नेको अनुमतिपत्र खोस्ने र निश्चित प्रतिशतभन्दा बढी सेयर बिक्री गर्न नपाइनेछ व्यवस्था गर्न माग गरे ।\n"}
+,{"stream_name":"stdout","time":53.810939073,"data":"  target: उनले सर्तअनुसार काम नगर्नेको अनुमतिपत्र खोस्ने र निश्चित प्रतिशतभन्दा बढी सेयर बिक्री गर्न नपाइने व्यवस्था गर्न माग गरे ।\n"}
+,{"stream_name":"stdout","time":53.810943939,"data":"\n"}
+,{"stream_name":"stdout","time":54.342515366,"data":"Different correct sentences: 500,890\n"}
+,{"stream_name":"stdout","time":139.275435606,"data":"Vocabulary size:       16000\n"}
+,{"stream_name":"stdout","time":139.275483917,"data":"Tokenizer fingerprint: 3f2ba96408926e9b\n"}
+,{"stream_name":"stdout","time":139.471146844,"data":"Sentence: जबकी उनी टाइगर श्राफसँगको सम्वन्धकै बलमा यहाँसम्म आएकी हुन् ।\n"}
+,{"stream_name":"stdout","time":139.471207112,"data":"Pieces:   ['▁जबकी', '▁उनी', '▁टाइगर', '▁श्र', 'ा', 'फ', 'सँगको', '▁सम्वन्ध', 'कै', '▁बलमा', '▁यहाँसम्म', '▁आएकी', '▁हुन्', '▁।']\n"}
+,{"stream_name":"stdout","time":139.471216329,"data":"IDs:      [10945, 300, 11483, 6952, 361, 954, 1488, 7866, 343, 1498, 8084, 2636, 314, 260]\n"}
+,{"stream_name":"stdout","time":139.507714464,"data":"\n"}
+,{"stream_name":"stdout","time":139.50781067,"data":"Round-trip exact on validation sentences: 100.00%\n"}
+,{"stream_name":"stdout","time":147.720020341,"data":"Training pairs:   549,998 (2 longer than 96 tokens left out)\n"}
+,{"stream_name":"stdout","time":147.720079731,"data":"Validation pairs: 11,000 (0 left out)\n"}
+,{"stream_name":"stdout","time":148.776385136,"data":"Batches per epoch:      2,881\n"}
+,{"stream_name":"stdout","time":148.776464665,"data":"Sentences per batch:    191 on average, from 1 to 512\n"}
+,{"stream_name":"stdout","time":148.776471843,"data":"Different batch shapes: 39\n"}
+,{"stream_name":"stdout","time":148.776476722,"data":"\n"}
+,{"stream_name":"stdout","time":148.77648088,"data":"Source batch:         (4, 32)\n"}
+,{"stream_name":"stdout","time":148.776484699,"data":"Decoder input batch:  (4, 32)\n"}
+,{"stream_name":"stdout","time":148.776489285,"data":"Decoder output batch: (4, 32)\n"}
+,{"stream_name":"stdout","time":149.582088634,"data":"Parameters: 52.3M\n"}
+,{"stream_name":"stdout","time":149.582130038,"data":"  of which the shared embedding table: 8.2M\n"}
+,{"stream_name":"stdout","time":155.681354386,"data":"First batch: 256 sentences\n"}
+,{"stream_name":"stdout","time":155.681447548,"data":"Logits shape: (256, 16, 16000) = (batch, target length, vocabulary)\n"}
+,{"stream_name":"stdout","time":155.681454159,"data":"Loss of the untrained model: 10.34\n"}
+,{"stream_name":"stdout","time":155.681457811,"data":"ln(vocabulary size):         9.68\n"}
+,{"stream_name":"stdout","time":156.787852832,"data":"input:  फलस्वरुप म नमरीकन पालुङ पुगी।\n"}
+,{"stream_name":"stdout","time":156.787898663,"data":"output: चचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचचच\n"}
+,{"stream_name":"stdout","time":156.787907113,"data":"\n"}
+,{"stream_name":"stdout","time":156.787911556,"data":"input:  तर उनी सलमानभन्दा २० वर्ष कान्छा हुनुहुन्छ।\n"}
+,{"stream_name":"stdout","time":156.787915838,"data":"output: गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी \n"}
+,{"stream_name":"stdout","time":156.78792122,"data":"\n"}
+,{"stream_name":"stdout","time":156.787924897,"data":"input:  राष्ट्र बैंकमार्फत यातायात व्यवसायी समितिहरूको बैंक खाता रोक्का गरिएपछि उनले ती खातामा भएको रकमबारे पनि प्रश्न उठाएका छे ।\n"}
+,{"stream_name":"stdout","time":156.787931152,"data":"output: गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी \n"}
+,{"stream_name":"stdout","time":156.787936383,"data":"\n"}
+,{"stream_name":"stdout","time":156.787940134,"data":"input:  धनुषा क्षेत्र नं.३ मा यसपटक तपाई पराजित भयो ।\n"}
+,{"stream_name":"stdout","time":156.787944687,"data":"output: गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी गरेकी \n"}
+,{"stream_name":"stdout","time":156.787963879,"data":"\n"}
+,{"stream_name":"stdout","time":156.787969212,"data":"input:  नेपालमा भ्रष्टाचारको जालो मौलाउँदै गएको छ र यसको पोषणमा अहिलेका प्रमुख दलहरूले कुनै कसर बाँकी राखेका छैनस् ।\n"}
+,{"stream_name":"stdout","time":156.787974861,"data":"output: पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ पशुपतिनाथ \n"}
+,{"stream_name":"stdout","time":156.787980436,"data":"\n"}
+,{"stream_name":"stdout","time":160.606918383,"data":"2,881 steps per epoch, 14,405 steps in total\n"}
+,{"stream_name":"stdout","time":160.606954906,"data":"Mixed precision: on (torch.float16)\n"}
+,{"stream_name":"stdout","time":161.27294735,"data":"Epoch 1/5: 2,881 steps to go\n"}
+,{"stream_name":"stdout","time":164.07045355,"data":"First step done in 2.8 s\n"}
+,{"stream_name":"stdout","time":221.295220289,"data":"Epoch 1/5 | step 400/2,881 | 6.67 steps/s | loss 7.588 | lr 1.0e-04 | memory 2.6+1.6GB | 6 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":281.391881179,"data":"Epoch 1/5 | step 808/2,881 | 6.73 steps/s | loss 5.514 | lr 2.0e-04 | memory 2.6+1.6GB | 5 min left in this epoch, 0.6 h in all\n"}
+,{"stream_name":"stdout","time":341.426405388,"data":"Epoch 1/5 | step 1,215/2,881 | 6.74 steps/s | loss 4.387 | lr 3.0e-04 | memory 2.6+1.6GB | 4 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":401.445357311,"data":"Epoch 1/5 | step 1,622/2,881 | 6.75 steps/s | loss 3.735 | lr 4.1e-04 | memory 2.6+1.6GB | 3 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":461.565903934,"data":"Epoch 1/5 | step 2,029/2,881 | 6.76 steps/s | loss 3.327 | lr 5.0e-04 | memory 2.6+1.6GB | 2 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":521.674472836,"data":"Epoch 1/5 | step 2,442/2,881 | 6.78 steps/s | loss 3.046 | lr 5.0e-04 | memory 2.6+1.6GB | 1 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":581.727609691,"data":"Epoch 1/5 | step 2,848/2,881 | 6.77 steps/s | loss 2.845 | lr 4.9e-04 | memory 2.6+1.6GB | 0 min left in this epoch, 0.5 h in all\n"}
+,{"stream_name":"stdout","time":598.119319338,"data":"Epoch 1: train loss 2.831 | valid loss 0.287 | 7.3 min\n"}
+,{"stream_name":"stdout","time":598.119368959,"data":"  [agreement_error] ✗\n"}
+,{"stream_name":"stdout","time":598.11937842,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":598.119383611,"data":"    output: हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":598.119388888,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":598.119394066,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":598.119398956,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":598.119404296,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":598.119424101,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":598.119430348,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":598.119434318,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":598.11943797,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":598.119441509,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":598.5573791,"data":"Epoch 2/5: 2,878 steps to go\n"}
+,{"stream_name":"stdout","time":598.721215043,"data":"First step done in 0.2 s\n"}
+,{"stream_name":"stdout","time":658.664099594,"data":"Epoch 2/5 | step 413/2,878 | 6.87 steps/s | loss 1.585 | lr 4.9e-04 | memory 2.6+1.6GB | 6 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":718.778318956,"data":"Epoch 2/5 | step 820/2,878 | 6.82 steps/s | loss 1.576 | lr 4.8e-04 | memory 2.6+1.6GB | 5 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":778.817932449,"data":"Epoch 2/5 | step 1,228/2,878 | 6.81 steps/s | loss 1.568 | lr 4.7e-04 | memory 2.6+1.6GB | 4 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":838.832864463,"data":"Epoch 2/5 | step 1,634/2,878 | 6.80 steps/s | loss 1.562 | lr 4.5e-04 | memory 2.6+1.6GB | 3 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":898.933464264,"data":"Epoch 2/5 | step 2,042/2,878 | 6.80 steps/s | loss 1.554 | lr 4.4e-04 | memory 2.6+1.6GB | 2 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":959.075376708,"data":"Epoch 2/5 | step 2,454/2,878 | 6.81 steps/s | loss 1.548 | lr 4.2e-04 | memory 2.6+1.6GB | 1 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":1019.17566976,"data":"Epoch 2/5 | step 2,862/2,878 | 6.80 steps/s | loss 1.542 | lr 4.0e-04 | memory 2.6+1.6GB | 0 min left in this epoch, 0.4 h in all\n"}
+,{"stream_name":"stdout","time":1033.130037658,"data":"Epoch 2: train loss 1.542 | valid loss 0.221 | 7.2 min\n"}
+,{"stream_name":"stdout","time":1033.130099767,"data":"  [agreement_error] ✗\n"}
+,{"stream_name":"stdout","time":1033.130107256,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":1033.130112553,"data":"    output: हामी गाडीबाट ओर्लिौं ।\n"}
+,{"stream_name":"stdout","time":1033.130117862,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":1033.130122879,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":1033.130127124,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1033.130132221,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1033.130136999,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":1033.130160734,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":1033.130163629,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1033.130166171,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1033.130168546,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1033.575866549,"data":"Epoch 3/5: 2,879 steps to go\n"}
+,{"stream_name":"stdout","time":1033.742544747,"data":"First step done in 0.2 s\n"}
+,{"stream_name":"stdout","time":1093.616871829,"data":"Epoch 3/5 | step 411/2,879 | 6.85 steps/s | loss 1.487 | lr 3.8e-04 | memory 2.6+1.6GB | 6 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1153.755640287,"data":"Epoch 3/5 | step 819/2,879 | 6.82 steps/s | loss 1.483 | lr 3.6e-04 | memory 2.6+1.6GB | 5 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1213.878323751,"data":"Epoch 3/5 | step 1,226/2,879 | 6.80 steps/s | loss 1.481 | lr 3.3e-04 | memory 2.6+1.6GB | 4 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1273.922429317,"data":"Epoch 3/5 | step 1,633/2,879 | 6.79 steps/s | loss 1.479 | lr 3.1e-04 | memory 2.6+1.6GB | 3 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1333.95398959,"data":"Epoch 3/5 | step 2,041/2,879 | 6.80 steps/s | loss 1.476 | lr 2.9e-04 | memory 2.6+1.6GB | 2 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1394.022543123,"data":"Epoch 3/5 | step 2,453/2,879 | 6.81 steps/s | loss 1.473 | lr 2.6e-04 | memory 2.6+1.6GB | 1 min left in this epoch, 0.3 h in all\n"}
+,{"stream_name":"stdout","time":1454.064791414,"data":"Epoch 3/5 | step 2,861/2,879 | 6.80 steps/s | loss 1.470 | lr 2.4e-04 | memory 2.6+1.6GB | 0 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1468.261809609,"data":"Epoch 3: train loss 1.470 | valid loss 0.185 | 7.2 min\n"}
+,{"stream_name":"stdout","time":1468.261852951,"data":"  [agreement_error] ✗\n"}
+,{"stream_name":"stdout","time":1468.261860279,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":1468.26186539,"data":"    output: हामी गाडीबाट ओर्लिौँ ।\n"}
+,{"stream_name":"stdout","time":1468.261870239,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":1468.2618756,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":1468.261879628,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1468.261884629,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1468.261889598,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":1468.261896601,"data":"  [no_error] ✓\n"}
+,{"stream_name":"stdout","time":1468.261900973,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1468.261917847,"data":"    output: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1468.261921676,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1468.720693407,"data":"Epoch 4/5: 2,880 steps to go\n"}
+,{"stream_name":"stdout","time":1468.880818464,"data":"First step done in 0.2 s\n"}
+,{"stream_name":"stdout","time":1528.850695944,"data":"Epoch 4/5 | step 412/2,880 | 6.85 steps/s | loss 1.434 | lr 2.1e-04 | memory 2.6+1.6GB | 6 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1588.961889404,"data":"Epoch 4/5 | step 821/2,880 | 6.83 steps/s | loss 1.432 | lr 1.9e-04 | memory 2.6+1.6GB | 5 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1649.056988477,"data":"Epoch 4/5 | step 1,228/2,880 | 6.81 steps/s | loss 1.432 | lr 1.7e-04 | memory 2.6+1.6GB | 4 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1709.176315999,"data":"Epoch 4/5 | step 1,636/2,880 | 6.80 steps/s | loss 1.432 | lr 1.4e-04 | memory 2.6+1.6GB | 3 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1769.273300853,"data":"Epoch 4/5 | step 2,042/2,880 | 6.79 steps/s | loss 1.431 | lr 1.2e-04 | memory 2.6+1.6GB | 2 min left in this epoch, 0.2 h in all\n"}
+,{"stream_name":"stdout","time":1829.287378602,"data":"Epoch 4/5 | step 2,454/2,880 | 6.81 steps/s | loss 1.429 | lr 1.0e-04 | memory 2.6+1.6GB | 1 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":1889.365934191,"data":"Epoch 4/5 | step 2,861/2,880 | 6.80 steps/s | loss 1.428 | lr 8.6e-05 | memory 2.6+1.6GB | 0 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":1903.765899885,"data":"Epoch 4: train loss 1.428 | valid loss 0.165 | 7.2 min\n"}
+,{"stream_name":"stdout","time":1903.765958722,"data":"  [agreement_error] ✗\n"}
+,{"stream_name":"stdout","time":1903.765967144,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":1903.765972527,"data":"    output: हामी गाडीबाट ओर्लिनौं ।\n"}
+,{"stream_name":"stdout","time":1903.765977556,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":1903.765982064,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":1903.765986241,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1903.765991484,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":1903.765996884,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":1903.766003989,"data":"  [no_error] ✗\n"}
+,{"stream_name":"stdout","time":1903.766008531,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1903.766013214,"data":"    output: कोसीकै स्थानीय पानीमा भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1903.766017649,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":1904.20960907,"data":"Epoch 5/5: 2,880 steps to go\n"}
+,{"stream_name":"stdout","time":1904.372039032,"data":"First step done in 0.2 s\n"}
+,{"stream_name":"stdout","time":1964.358558213,"data":"Epoch 5/5 | step 413/2,880 | 6.87 steps/s | loss 1.406 | lr 7.0e-05 | memory 2.6+1.6GB | 6 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":2024.484800036,"data":"Epoch 5/5 | step 820/2,880 | 6.82 steps/s | loss 1.407 | lr 5.7e-05 | memory 2.6+1.6GB | 5 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":2084.539168431,"data":"Epoch 5/5 | step 1,227/2,880 | 6.81 steps/s | loss 1.407 | lr 4.6e-05 | memory 2.6+1.6GB | 4 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":2144.640126507,"data":"Epoch 5/5 | step 1,634/2,880 | 6.80 steps/s | loss 1.405 | lr 3.7e-05 | memory 2.6+1.6GB | 3 min left in this epoch, 0.1 h in all\n"}
+,{"stream_name":"stdout","time":2204.710350037,"data":"Epoch 5/5 | step 2,042/2,880 | 6.80 steps/s | loss 1.404 | lr 3.0e-05 | memory 2.6+1.6GB | 2 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":2264.746175975,"data":"Epoch 5/5 | step 2,454/2,880 | 6.81 steps/s | loss 1.404 | lr 2.6e-05 | memory 2.6+1.6GB | 1 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":2324.795237739,"data":"Epoch 5/5 | step 2,863/2,880 | 6.81 steps/s | loss 1.404 | lr 2.5e-05 | memory 2.6+1.6GB | 0 min left in this epoch, 0.0 h in all\n"}
+,{"stream_name":"stdout","time":2338.761078444,"data":"Epoch 5: train loss 1.404 | valid loss 0.163 | 7.2 min\n"}
+,{"stream_name":"stdout","time":2338.76112311,"data":"  [agreement_error] ✗\n"}
+,{"stream_name":"stdout","time":2338.761130101,"data":"    input:  हामी गाडीबाट ओर्लिन् ।\n"}
+,{"stream_name":"stdout","time":2338.761135233,"data":"    output: हामी गाडीबाट ओर्लिनौं ।\n"}
+,{"stream_name":"stdout","time":2338.761139987,"data":"    target: हामी गाडीबाट ओर्ल्यौं ।\n"}
+,{"stream_name":"stdout","time":2338.761144909,"data":"  [multi_error] ✗\n"}
+,{"stream_name":"stdout","time":2338.761149924,"data":"    input:  यो सानैदेखि बहादूर स्वभावकी थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":2338.76115526,"data":"    output: यो सानैदेखि बहादूर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ ।\n"}
+,{"stream_name":"stdout","time":2338.761160427,"data":"    target: यो सानैदेखि बहादुर स्वभावको थियो, अहिलेसम्म राम्रो गरिरहेको छ भन्नुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":2338.761167637,"data":"  [no_error] ✗\n"}
+,{"stream_name":"stdout","time":2338.761172186,"data":"    input:  कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":2338.76117752,"data":"    output: कोसीकै स्थानीय पानीमा भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":2338.761182688,"data":"    target: कोसीकै पानीमा स्थानीय भर परेका छन् ।\n"}
+,{"stream_name":"stdout","time":2339.134547351,"data":"Loaded the best model, from epoch 5\n"}
+,{"stream_name":"stdout","time":2677.553563317,"data":"No test scores from run A or run C were found, so there is nothing to compare with.\n"}
+,{"stream_name":"stdout","time":2677.620064707,"data":"agreement_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620123163,"data":"  input:  सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गर्यौ ।\n"}
+,{"stream_name":"stdout","time":2677.620131216,"data":"  output: सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गरे ।\n"}
+,{"stream_name":"stdout","time":2677.620136378,"data":"  target: सुत्केरीको घरमा अण्डा र झण्डा कार्यक्रमले पनि सफलता पाएको उनले दाबी गरे ।\n"}
+,{"stream_name":"stdout","time":2677.620141211,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620144809,"data":"auxiliary_verb_missing ✗\n"}
+,{"stream_name":"stdout","time":2677.620149503,"data":"  input:  चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको प्रयो पनि सुरु गरेको ।\n"}
+,{"stream_name":"stdout","time":2677.620153749,"data":"  output: चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको पनि सुरु गरेको थियो ।\n"}
+,{"stream_name":"stdout","time":2677.620162674,"data":"  target: चिनियाँ सेनाले उच्च दबाबवाला अक्सिजन थेरापी तथा विशेष रुपले बनाइएको पोर्टेबल ब्यारेकको प्रयो पनि सुरु गरेको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620167433,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620170783,"data":"case_marker_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620174444,"data":"  input:  मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानकी लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620180783,"data":"  output: मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानका लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620184808,"data":"  target: मंसिर पहिलो साता छायांकन थालिने फिल्ममा मानिसले दाल, भात, तरकारी खानका लागि गर्ने संघर्षको कथा बोल्ने बताइएको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620188898,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620192375,"data":"homophones_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620195446,"data":"  input:  त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तिन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":2677.620199846,"data":"  output: त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तीन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":2677.620228671,"data":"  target: त्रिविले छानबिन समिति गठन गरे पनि विद्यार्थी प्रतिनिधिलाई नसमेटिएको भन्दै तीन विद्यार्थी संगठनले पुन: तालाबन्दी गरेका हुन् ।\n"}
+,{"stream_name":"stdout","time":2677.620235043,"data":"\n"}
+,{"stream_name":"stdout","time":2677.62023886,"data":"main_verb_missing ✗\n"}
+,{"stream_name":"stdout","time":2677.620243007,"data":"  input:  उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने हो ।\n"}
+,{"stream_name":"stdout","time":2677.620248564,"data":"  output: उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने हो ।\n"}
+,{"stream_name":"stdout","time":2677.620253831,"data":"  target: उनीहरुसँग पनि वार्ता गर्ने र राज्यबाट उनीहरुलाई पनि सम्बोधन गर्ने भनेको हो ।\n"}
+,{"stream_name":"stdout","time":2677.620258905,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620262708,"data":"multi_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620266702,"data":"  input:  बाटो काट्न जेब्रा आइरहेको छ क्रस नभएको गुनासोहरु बढी ?\n"}
+,{"stream_name":"stdout","time":2677.620271499,"data":"  output: बाटो काट्न जेब्रा क्रस नभएको गुनासोहरु बढी आइरहेको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620276482,"data":"  target: बाटो काट्न जेब्रा क्रस नभएको गुनासोहरु बढी आइरहेको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620281391,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620285329,"data":"no_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620289297,"data":"  input:  मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":2677.620294232,"data":"  output: मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":2677.62029982,"data":"  target: मिडफिल्डमा रवी पासवान, रोहित चन्द, विक्रम लामा र सुजल श्रेष्ठले खेल्नेछन् ।\n"}
+,{"stream_name":"stdout","time":2677.620304824,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620308549,"data":"punctuation_error ✓\n"}
+,{"stream_name":"stdout","time":2677.6203127,"data":"  input:  मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ\n"}
+,{"stream_name":"stdout","time":2677.620322645,"data":"  output: मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620328997,"data":"  target: मेलम्चीको आसले काठमाडौंको तिर्खा बढाएसँगै मुहान क्षेत्र भ्रमणमा आउनेहरूका कारण आन्तरिक पर्यटन पनि फस्टाएको छ ।\n"}
+,{"stream_name":"stdout","time":2677.620334545,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620338255,"data":"sentence_structure_error ✓\n"}
+,{"stream_name":"stdout","time":2677.620342314,"data":"  input:  संसदको अर्थ दिएको छ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन।\n"}
+,{"stream_name":"stdout","time":2677.620348048,"data":"  output: संसदको अर्थ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन दिएको छ।\n"}
+,{"stream_name":"stdout","time":2677.62035334,"data":"  target: संसदको अर्थ समितिले पनि एनसेलको पुँजी वृद्धि लगायत नयाँ योजना रोक्न यसअघि नै निर्देशन दिएको छ।\n"}
+,{"stream_name":"stdout","time":2677.620358805,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620362741,"data":"spelling_error ✗\n"}
+,{"stream_name":"stdout","time":2677.620366703,"data":"  input:  त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रूप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":2677.620371944,"data":"  output: त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रूप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":2677.620376558,"data":"  target: त्यसभन्दा बाहिर स्पेसल प्रोटेक्सन ग्रुप र एनएसजी कमान्डोको टोली रहनेछ।\n"}
+,{"stream_name":"stdout","time":2677.620381889,"data":"\n"}
+,{"stream_name":"stdout","time":2677.620385676,"data":"verb_inflections ✓\n"}
+,{"stream_name":"stdout","time":2677.620389657,"data":"  input:  उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्नेछ व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":2677.620394466,"data":"  output: उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्ने व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":2677.620399409,"data":"  target: उक्त कोषमा सरकार र गैरसरकारी संस्थाले रकम राख्न सक्ने व्यवस्था छ ।\n"}
+,{"stream_name":"stdout","time":2677.620404713,"data":"\n"}
+,{"stream_name":"stdout","time":2677.868165794,"data":"Saved:\n"}
+,{"stream_name":"stdout","time":2677.868194927,"data":"  best.pt                   210.4 MB\n"}
+,{"stream_name":"stdout","time":2677.868210974,"data":"  history.json                0.0 MB\n"}
+,{"stream_name":"stdout","time":2677.868215264,"data":"  last.pt                   629.3 MB\n"}
+,{"stream_name":"stdout","time":2677.868218589,"data":"  nepali_sp.model             0.5 MB\n"}
+,{"stream_name":"stdout","time":2677.868222017,"data":"  nepali_sp.vocab             0.5 MB\n"}
+,{"stream_name":"stdout","time":2677.868225068,"data":"  test_predictions.csv       14.4 MB\n"}
+,{"stream_name":"stdout","time":2677.868228277,"data":"  test_scores.csv             0.0 MB\n"}
+,{"stream_name":"stdout","time":2677.973981249,"data":"input:  म भात खान्छ ।\n"}
+,{"stream_name":"stdout","time":2677.974011254,"data":"output: म भात खान्छु । \n"}
+,{"stream_name":"stdout","time":2677.974016391,"data":"\n"}
+,{"stream_name":"stdout","time":2677.974019877,"data":"input:  हामी हिजो स्कूल गयो ।\n"}
+,{"stream_name":"stdout","time":2677.974023369,"data":"output: हामी हिजो स्कूल गयौं । \n"}
+,{"stream_name":"stdout","time":2677.974027205,"data":"\n"}
+,{"stream_name":"stdout","time":2677.974030399,"data":"input:  उहाँ भोलि घर जान्छ ।\n"}
+,{"stream_name":"stdout","time":2677.974033756,"data":"output: उहाँ भोलि घर जानुहुन्छ । \n"}
+,{"stream_name":"stdout","time":2677.974037227,"data":"\n"}
+,{"stream_name":"stdout","time":2677.974040629,"data":"input:  मेरो दिदी डाक्टर हुनुहुन्छ ।\n"}
+,{"stream_name":"stdout","time":2677.974044359,"data":"output: मेरो दिदी डाक्टर हुनुहुन्छ । (unchanged)\n"}
+,{"stream_name":"stdout","time":2677.974048213,"data":"\n"}
+,{"stream_name":"stdout","time":2677.974051422,"data":"input:  नेपालको राजधानी काठमाडौ हो ।\n"}
+,{"stream_name":"stdout","time":2677.974055049,"data":"output: नेपालको राजधानी काठमाडौं हो । \n"}
+,{"stream_name":"stdout","time":2677.974058376,"data":"\n"}
+,{"stream_name":"stdout","time":2677.974061471,"data":"input:  आज मौसम राम्रो छ ।\n"}
+,{"stream_name":"stdout","time":2677.97406499,"data":"output: आज मौसम राम्रो छ । (unchanged)\n"}
+,{"stream_name":"stdout","time":2677.974068464,"data":"\n"}
+,{"stream_name":"stderr","time":2683.918362763,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2683.918404064,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2684.158209749,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2684.158260555,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2685.096545225,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2685.20133491,"data":"[NbConvertApp] Writing 184019 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2687.677543624,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2688.401462395,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":2688.401491237,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2688.401825182,"data":"[NbConvertApp] Writing 533257 bytes to __results__.html\n"}
+]

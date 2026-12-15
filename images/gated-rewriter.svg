@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" font-family="'Segoe UI', Helvetica, Arial, 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', sans-serif" viewBox="0 0 960 236" role="img" aria-label="The gated rewriter: the tagger runs one pass; if it would change anything, the rewriter rewrites the sentence; otherwise the sentence is returned unchanged."><rect width="960" height="236" fill="#ffffff"/>
+    <defs><marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15171c"/></marker></defs>
+    <g fill="none" stroke="#15171c" stroke-opacity=".35"><rect x="10" y="84" width="130" height="64" rx="8"/><rect x="640" y="150" width="170" height="64" rx="8"/><rect x="850" y="84" width="100" height="64" rx="8"/></g>
+    <rect x="180" y="76" width="170" height="80" rx="8" fill="none" stroke="#f47230" stroke-width="2"/>
+    <rect x="390" y="76" width="180" height="80" rx="8" fill="none" stroke="#00b894" stroke-width="2"/>
+    <rect x="640" y="18" width="170" height="64" rx="8" fill="none" stroke="#257de0" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="75" y="121" font-size="14" font-weight="700">Sentence</text>
+      <text x="265" y="104" font-size="14" font-weight="700">NepBERTa tagger</text><text x="265" y="124" font-size="12.5">one pass</text><text x="265" y="140" font-size="12.5">its own edits are discarded</text>
+      <text x="480" y="108" font-size="14" font-weight="700">Would it change</text><text x="480" y="126" font-size="14" font-weight="700">anything?</text>
+      <text x="725" y="46" font-size="14" font-weight="700">Rewriter (C10)</text><text x="725" y="66" font-size="12.5">rewrites the sentence</text>
+      <text x="725" y="178" font-size="14" font-weight="700">Keep the sentence</text><text x="725" y="198" font-size="12.5">unchanged</text>
+      <text x="900" y="121" font-size="14" font-weight="700">Output</text>
+      <text x="606" y="43" font-size="12" opacity=".8" text-anchor="start">yes</text>
+      <text x="606" y="177" font-size="12" opacity=".8" text-anchor="start">no</text>
+    </g>
+    <g stroke="#15171c" stroke-width="1.4" fill="none" marker-end="url(#ah5)">
+      <line x1="142" y1="116" x2="176" y2="116"/><line x1="352" y1="116" x2="386" y2="116"/>
+      <path d="M572 106H600V50H636"/><path d="M572 126H600V182H636"/><path d="M812 50H830V106H846"/><path d="M812 182H830V126H846"/>
+    </g>
+  </svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="236" font-family="'Segoe UI', Helvetica, Arial, 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', sans-serif" viewBox="0 0 920 236" role="img" aria-label="The rewriter: the sentence is split into SentencePiece subwords, encoded by six Transformer layers, and a six-layer decoder that attends to the encoder generates the corrected sentence one subword at a time, feeding each choice back in."><rect width="920" height="236" fill="#ffffff"/>
+    <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15171c"/></marker></defs>
+    <g text-anchor="middle">
+      <text x="85" y="52" font-size="12.5" opacity=".7">sentence with errors</text>
+      <rect x="10" y="64" width="150" height="72" rx="8" fill="none" stroke="#15171c" stroke-opacity=".35"/>
+      <text x="85" y="106" font-size="16" lang="ne">त्यो कमजोरि भएकै ।</text>
+      <rect x="190" y="64" width="120" height="72" rx="8" fill="none" stroke="#15171c" stroke-opacity=".35"/>
+      <text x="250" y="94" font-size="13.5" font-weight="700">SentencePiece</text><text x="250" y="114" font-size="12.5">16,000 subwords</text>
+      <rect x="352" y="48" width="150" height="88" rx="8" fill="none" stroke="#257de0" stroke-opacity=".45"/>
+      <rect x="346" y="54" width="150" height="88" rx="8" fill="#ffffff" stroke="#257de0" stroke-opacity=".7"/>
+      <rect x="340" y="60" width="150" height="88" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+      <text x="415" y="92" font-size="14" font-weight="700">Encoder</text><text x="415" y="112" font-size="12.5">6 layers, width 512</text><text x="415" y="130" font-size="12.5">8 attention heads</text>
+      <rect x="582" y="48" width="150" height="88" rx="8" fill="none" stroke="#257de0" stroke-opacity=".45"/>
+      <rect x="576" y="54" width="150" height="88" rx="8" fill="#ffffff" stroke="#257de0" stroke-opacity=".7"/>
+      <rect x="570" y="60" width="150" height="88" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+      <text x="645" y="92" font-size="14" font-weight="700">Decoder</text><text x="645" y="112" font-size="12.5">6 layers, width 512</text><text x="645" y="130" font-size="12.5">attends to the encoder</text>
+      <text x="830" y="52" font-size="12.5" opacity=".7">corrected sentence</text>
+      <rect x="760" y="64" width="150" height="72" rx="8" fill="none" stroke="#15171c" stroke-opacity=".35"/>
+      <text x="835" y="106" font-size="16" lang="ne">त्यो कमजोरी भएकै छ ।</text>
+      <text x="530" y="96" font-size="12" opacity=".75">context</text>
+      <text x="530" y="20" font-size="12.5">52.3M parameters, trained from scratch</text>
+      <text x="740" y="222" font-size="12" opacity=".75">each new subword is fed back in (greedy decoding)</text>
+    </g>
+    <g stroke="#15171c" stroke-width="1.4" fill="none" marker-end="url(#ah2)">
+      <line x1="162" y1="100" x2="186" y2="100"/><line x1="312" y1="100" x2="336" y2="100"/><line x1="492" y1="104" x2="566" y2="104"/><line x1="722" y1="100" x2="756" y2="100"/>
+      <path d="M835 138V200H645V152"/>
+    </g>
+    <path d="M340 36V30H732V36" stroke="#15171c" stroke-opacity=".45" fill="none"/>
+  </svg>

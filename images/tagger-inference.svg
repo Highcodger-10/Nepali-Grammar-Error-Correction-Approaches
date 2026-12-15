@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="262" font-family="'Segoe UI', Helvetica, Arial, 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', sans-serif" viewBox="0 0 960 262" role="img" aria-label="Tagger inference: run the tagger; if no word's error probability reaches the threshold, output the sentence; otherwise edit only the words whose best edit beats keep plus keep_bias, apply the tags, and repeat on the new sentence while it changes and passes remain."><rect width="960" height="262" fill="#ffffff"/>
+    <defs><marker id="ah4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15171c"/></marker></defs>
+    <g fill="none" stroke="#15171c" stroke-opacity=".35"><rect x="10" y="60" width="120" height="80" rx="8"/><rect x="170" y="60" width="160" height="80" rx="8"/><rect x="590" y="60" width="180" height="80" rx="8"/><rect x="810" y="60" width="140" height="80" rx="8"/><rect x="380" y="196" width="160" height="56" rx="8" stroke-width="2" stroke-opacity=".8"/></g>
+    <rect x="370" y="60" width="180" height="80" rx="8" fill="none" stroke="#f47230" stroke-width="2"/>
+    <rect x="590" y="60" width="180" height="80" rx="8" fill="none" stroke="#f47230" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="70" y="96" font-size="14" font-weight="700">Sentence</text><text x="70" y="116" font-size="12.5">pass 1, 2, …</text>
+      <text x="250" y="90" font-size="14" font-weight="700">Run the tagger</text><text x="250" y="110" font-size="12.5">best tag and P(wrong)</text><text x="250" y="126" font-size="12.5">for every word</text>
+      <text x="460" y="84" font-size="14" font-weight="700">Is there an error?</text><text x="460" y="102" font-size="12.5">highest P(wrong) ≥</text><text x="460" y="117" font-size="12.5">min_error_prob</text><text x="460" y="132" font-size="12" opacity=".75">stricter from pass 2</text>
+      <text x="680" y="84" font-size="14" font-weight="700">Which words to edit?</text><text x="680" y="102" font-size="12.5">only where P(best edit)</text><text x="680" y="117" font-size="12.5">&gt; P($KEEP) + keep_bias</text>
+      <text x="880" y="96" font-size="14" font-weight="700">Apply the tags</text><text x="880" y="116" font-size="12.5">new sentence</text>
+      <text x="460" y="220" font-size="14" font-weight="700">Output</text><text x="460" y="238" font-size="12.5">corrected sentence</text>
+      <text x="475" y="20" font-size="12.5" opacity=".8">if anything changed and passes remain: tag the new sentence again</text>
+      <text x="570" y="88" font-size="12" opacity=".8" dx="0" dy="-8">yes</text>
+      <text x="474" y="172" font-size="12" opacity=".8" text-anchor="start">no</text>
+      <text x="690" y="216" font-size="12" opacity=".8">nothing changed, or pass limit reached</text>
+    </g>
+    <g stroke="#15171c" stroke-width="1.4" fill="none" marker-end="url(#ah4)">
+      <line x1="132" y1="100" x2="166" y2="100"/><line x1="332" y1="100" x2="366" y2="100"/><line x1="552" y1="100" x2="586" y2="100"/><line x1="772" y1="100" x2="806" y2="100"/>
+      <path d="M880 58V30H70V56"/><line x1="460" y1="142" x2="460" y2="192"/><path d="M880 142V224H544"/>
+    </g>
+  </svg>
