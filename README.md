@@ -581,10 +581,11 @@ The two taggers differ only in the encoder, yet NepBERTa's is ahead on every one
 
 ## Next steps
 
+- **Pretrained sequence-to-sequence models:** fine-tuning mT5 and mBART-50, both pretrained on data that includes Nepali, on the same training pairs, and scoring them on the same 22,000 test pairs. Comparing them with the rewriter trained from scratch would separate the effect of pretraining from the effect of rewriting versus tagging.
+- **Prompted LLMs:** correcting a fixed sample of the test sentences, the same number from each category, with multilingual LLMs prompted with no examples and with a few, without any training. They would be scored with the same scorer, including how many correct sentences they change. Because an LLM may give a valid correction that differs from the reference, a sample of their outputs would also be checked by hand.
 - **A small test set of real errors:** 150 to 200 sentences with errors from real Nepali writing, plus 50 to 100 correct ones, corrected under a written guideline, with a second annotator on a subset to measure agreement. It would be used only for testing.
-- **Pretrained generative models:** fine-tuning mT5-small on the same data, to separate the effect of pretraining from the effect of rewriting versus tagging, and a prompted open LLM as a baseline without training.
 - **Better gates:** gating on the detection layer alone, which also flags errors the tags cannot express, and letting the tagger fix confident simple cases itself so that only hard sentences reach the rewriter.
-- **A confidence threshold for the rewriter**, and several training seeds for the key comparisons.
+- **Beam search and a confidence threshold for the rewriter**, and several training seeds for the key comparisons.
 
 ## References
 
